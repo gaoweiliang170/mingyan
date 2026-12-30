@@ -1,0 +1,51 @@
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.51.3. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:60: FutureWarning: Support for PyTorch < 2.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have PyTorch 2.5.1+cu124. Please upgrade to PyTorch >= 2.6.
+  warnings.warn(
+[A] 命中缓存 /hy-tmp/mingyan/cache/v7_packed_1536.npy，shape=(26190, 1536)
+[B] packed 26190 条 x 1536，约真实 token 40.2M
+    每 epoch 5238 步，共 5238 步，BS=5 GA=1
+[C] 加载模型...
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.08it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.21it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.76it/s]
+trainable params: 66,060,288 || all params: 4,088,528,384 || trainable%: 1.6157
+[OPT] CPU 优化器向量化：66.1M 参数, 24 线程
+[D] 开始训练
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ep1 step 1/5238 optstep=1 loss=7.1271 vram=24.4G cpu=14% 1088tok/s 7s
+ep1 step 2/5238 optstep=2 loss=6.0147 vram=24.4G cpu=12% 1272tok/s 12s
+ep1 step 3/5238 optstep=3 loss=5.0803 vram=24.4G cpu=13% 1346tok/s 17s
+ep1 step 4/5238 optstep=4 loss=4.7432 vram=24.4G cpu=11% 1389tok/s 22s
+ep1 step 5/5238 optstep=5 loss=5.8670 vram=24.4G cpu=12% 1415tok/s 27s
+ep1 step 6/5238 optstep=6 loss=4.2113 vram=24.4G cpu=12% 1434tok/s 32s
+ep1 step 7/5238 optstep=7 loss=4.3992 vram=24.4G cpu=12% 1447tok/s 37s
+ep1 step 8/5238 optstep=8 loss=5.3171 vram=24.4G cpu=12% 1456tok/s 42s
+ep1 step 9/5238 optstep=9 loss=5.5596 vram=24.4G cpu=12% 1464tok/s 47s
+ep1 step 10/5238 optstep=10 loss=4.6801 vram=24.4G cpu=12% 1470tok/s 52s
+ep1 step 11/5238 optstep=11 loss=4.2951 vram=24.4G cpu=13% 1476tok/s 57s
+ep1 step 12/5238 optstep=12 loss=4.2729 vram=24.4G cpu=12% 1480tok/s 62s
+ep1 step 13/5238 optstep=13 loss=4.2507 vram=24.4G cpu=12% 1483tok/s 67s
+ep1 step 14/5238 optstep=14 loss=4.5171 vram=24.4G cpu=12% 1487tok/s 72s
+ep1 step 15/5238 optstep=15 loss=4.7420 vram=24.4G cpu=12% 1490tok/s 77s
+ep1 step 16/5238 optstep=16 loss=5.7555 vram=24.4G cpu=12% 1492tok/s 82s
+ep1 step 17/5238 optstep=17 loss=4.6816 vram=24.4G cpu=12% 1495tok/s 87s
+ep1 step 18/5238 optstep=18 loss=4.2124 vram=24.4G cpu=12% 1496tok/s 92s
+ep1 step 19/5238 optstep=19 loss=4.6382 vram=24.4G cpu=12% 1498tok/s 97s
+ep1 step 20/5238 optstep=20 loss=3.7767 vram=24.4G cpu=12% 1500tok/s 102s
+ep1 step 21/5238 optstep=21 loss=5.5664 vram=24.4G cpu=12% 1501tok/s 107s
+ep1 step 22/5238 optstep=22 loss=4.1333 vram=24.4G cpu=12% 1502tok/s 112s
+ep1 step 23/5238 optstep=23 loss=4.8242 vram=24.4G cpu=12% 1503tok/s 117s
+ep1 step 24/5238 optstep=24 loss=6.3525 vram=24.4G cpu=12% 1504tok/s 123s
+ep1 step 25/5238 optstep=25 loss=4.7978 vram=24.4G cpu=12% 1505tok/s 128s
+ep1 step 26/5238 optstep=26 loss=4.2814 vram=24.4G cpu=12% 1506tok/s 133s
+ep1 step 27/5238 optstep=27 loss=6.1495 vram=24.4G cpu=13% 1507tok/s 138s
+ep1 step 28/5238 optstep=28 loss=3.8164 vram=24.4G cpu=11% 1508tok/s 143s
+ep1 step 29/5238 optstep=29 loss=5.1752 vram=24.4G cpu=11% 1509tok/s 148s
+ep1 step 30/5238 optstep=30 loss=4.4768 vram=24.4G cpu=12% 1509tok/s 153s
+ep1 step 40/5238 optstep=40 loss=4.4520 vram=24.4G cpu=11% 1514tok/s 203s
+ep1 step 60/5238 optstep=60 loss=4.7718 vram=24.4G cpu=12% 1520tok/s 303s
+ep1 step 80/5238 optstep=80 loss=4.7083 vram=24.4G cpu=12% 1521tok/s 404s
+ep1 step 100/5238 optstep=100 loss=4.7268 vram=24.4G cpu=12% 1523tok/s 504s
+ep1 step 120/5238 optstep=120 loss=4.4676 vram=24.4G cpu=12% 1523tok/s 605s
+ep1 step 140/5238 optstep=140 loss=4.4640 vram=24.4G cpu=12% 1524tok/s 706s
+ep1 step 160/5238 optstep=160 loss=4.9077 vram=24.4G cpu=12% 1524tok/s 806s
+ep1 step 180/5238 optstep=180 loss=4.5113 vram=24.4G cpu=13% 1524tok/s 907s

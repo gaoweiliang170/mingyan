@@ -1,0 +1,6 @@
+身份/能力语料: 52
+日常闲聊: 64
+firefly 总量: 1649399 抽样: 200000
+firefly 采用: 166535
+kind 分布: {"BELLE": 62941, "Cot": 9107, "ProductDesc": 8628, "AncientPoem": 8529, "OpenQA": 8321, "JinYongGeneration": 6179, "Summary": 6071, "LyricGeneration": 6063, "MusicComment": 6053, "Translation": 6042, "TextCorrection": 6022, "Composition": 6020, "KeywordRecognition": 6013, "ClassicalChinese": 5831, "Couplet": 3663, "Dictionary": 3657, "MRC": 3324, "StoryGeneration": 2198, "NER": 1669, "Program": 124, "ProseGeneration": 80}
+总计 166651 条 -> /hy-tmp/mingyan/data/mingyan_train_v7.jsonl (148.4 MB)

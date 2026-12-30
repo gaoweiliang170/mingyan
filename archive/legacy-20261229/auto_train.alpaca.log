@@ -1,0 +1,1676 @@
+[2026-12-29 12:12:53] ===== 自动训练启动 =====
+torch 2.14.1+cu130 cuda True NVIDIA GeForce RTX 4090
+[2026-12-29 12:12:55] ✓ 环境就绪
+[2026-12-29 12:12:55] ✓ 使用在线数据集 AI-ModelScope/alpaca-gpt4-data-zh#500
+[2026-12-29 12:12:55] ✓ 模型缓存就绪
+[2026-12-29 12:12:55] ▶ 训练开始（第 1 次，epoch=1 bs=8 ga=2 len=1024）
+run sh: `/usr/bin/python3 /usr/local/lib/python3.10/dist-packages/swift/cli/sft.py --model Qwen/Qwen2-1.5B-Instruct --tuner_type lora --dataset AI-ModelScope/alpaca-gpt4-data-zh#500 --num_train_epochs 1 --per_device_train_batch_size 8 --gradient_accumulation_steps 2 --max_length 1024 --torch_dtype bfloat16 --output_dir /root/mingyan/out_resume --logging_steps 10 --save_steps 5 --save_total_limit 2`
+[INFO:swift] Successfully registered `/usr/local/lib/python3.10/dist-packages/swift/dataset/data/dataset_info.json`.
+/usr/local/lib/python3.10/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:13:04,665 | INFO    | modelscope_hub.download | Downloading 10 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/10 [00:00<?, ?file/s]Downloading: 100%|██████████| 10/10 [00:00<00:00, 928.87file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting args.lazy_tokenize: False
+[INFO:swift] Setting args.dataloader_num_workers: 1
+[INFO:swift] output_dir: /root/mingyan/out_resume/v0-20261229-121304
+[INFO:swift] args: SftArguments(
+acc_strategy=token,
+accelerator_config={'dispatch_batches': False},
+adalora_beta1=0.85,
+adalora_beta2=0.85,
+adalora_deltaT=1,
+adalora_init_r=12,
+adalora_orth_reg_weight=0.5,
+adalora_target_r=8,
+adalora_tfinal=0,
+adalora_tinit=0,
+adam_beta1=0.9,
+adam_beta2=0.95,
+adam_epsilon=1e-08,
+adapter_act=gelu,
+adapter_length=128,
+adapters=[],
+add_non_thinking_prefix=True,
+add_version=True,
+agent_template=None,
+aligner_lr=None,
+attn_impl=None,
+auto_find_batch_size=False,
+average_tokens_across_devices=True,
+batch_eval_metrics=False,
+bf16=True,
+bf16_full_eval=False,
+bnb_4bit_compute_dtype=torch.bfloat16,
+bnb_4bit_quant_storage=None,
+bnb_4bit_quant_type=nf4,
+bnb_4bit_use_double_quant=True,
+boft_block_num=0,
+boft_block_size=4,
+boft_dropout=0.0,
+boft_n_butterfly_factor=1,
+cached_dataset=[],
+cached_val_dataset=[],
+callbacks=[],
+check_model=True,
+columns={},
+create_checkpoint_symlink=False,
+custom_dataset_info=[],
+custom_register_path=[],
+data_seed=42,
+dataloader_drop_last=False,
+dataloader_in_order=True,
+dataloader_multiprocessing_context=None,
+dataloader_num_workers=None,
+dataloader_persistent_workers=True,
+dataloader_pin_memory=True,
+dataloader_prefetch_factor=None,
+dataset=['AI-ModelScope/alpaca-gpt4-data-zh#500'],
+dataset_num_proc=1,
+dataset_shuffle=True,
+ddp_backend=None,
+ddp_broadcast_buffers=None,
+ddp_bucket_cap_mb=None,
+ddp_find_unused_parameters=None,
+ddp_static_graph=None,
+ddp_timeout=18000000,
+debug=None,
+decision_drop_instructions=0.0,
+decision_shuffle_fields=False,
+decision_state_as_text=0.0,
+decision_subsample_options=0,
+deepspeed=None,
+deepspeed_autotp_size=None,
+device_groups=None,
+device_map=None,
+disable_auto_column_mapping=False,
+disable_ignore_empty_think=False,
+disable_tqdm=None,
+do_eval=False,
+do_predict=False,
+do_train=False,
+download_mode=reuse_dataset_if_exists,
+ds3_gather_for_generation=True,
+early_stop_interval=None,
+enable_channel_loss=False,
+enable_dft_loss=False,
+enable_jit_checkpoint=False,
+enable_npu_model_patch=True,
+enable_thinking=None,
+entropack_linear_type=None,
+entropack_target_bpp=None,
+eval_accumulation_steps=None,
+eval_dataset=[],
+eval_dataset_args=None,
+eval_delay=0,
+eval_do_concat_batches=True,
+eval_generation_config=None,
+eval_limit=None,
+eval_metric=None,
+eval_on_start=False,
+eval_steps=5.0,
+eval_strategy=no,
+eval_use_evalscope=False,
+eval_use_gather_object=False,
+experts_impl=None,
+external_plugins=[],
+extra_eval_args=None,
+fourier_n_frequency=2000,
+fourier_scaling=300.0,
+fp16=False,
+fp16_full_eval=False,
+freeze_aligner=True,
+freeze_llm=False,
+freeze_parameters=[],
+freeze_parameters_ratio=0.0,
+freeze_parameters_regex=None,
+freeze_vit=True,
+fsdp=[],
+fsdp_config=None,
+full_determinism=False,
+galore_cos_threshold=0.4,
+galore_gamma_proj=2,
+galore_optim_per_parameter=False,
+galore_proj_bits=4,
+galore_proj_group_size=256,
+galore_proj_quant=False,
+galore_proj_type=std,
+galore_quantization=False,
+galore_queue_size=5,
+galore_rank=128,
+galore_scale=1.0,
+galore_target_modules=None,
+galore_update_proj_gap=50,
+galore_with_embedding=False,
+generation_config=None,
+generation_max_length=None,
+generation_num_beams=None,
+gradient_accumulation_steps=2,
+gradient_checkpointing=True,
+gradient_checkpointing_kwargs=None,
+greater_is_better=False,
+group_by_length=False,
+hqq_axis=None,
+hub_always_push=False,
+hub_model_id=None,
+hub_private_repo=None,
+hub_revision=None,
+hub_strategy=every_save,
+hub_token=<HUB_TOKEN>,
+ignore_args_error=False,
+ignore_data_skip=False,
+include_for_metrics=[],
+include_num_input_tokens_seen=False,
+init_strategy=None,
+init_weights=True,
+interleave_prob=None,
+is_binary_loss_scale=None,
+label_names=None,
+label_smoothing_factor=0.0,
+lazy_tokenize=False,
+learning_rate=0.0001,
+length_column_name=length,
+liger_kernel_config=None,
+lisa_activated_layers=0,
+lisa_step_interval=20,
+llamapro_num_groups=None,
+llamapro_num_new_blocks=4,
+load_args=False,
+load_best_model_at_end=False,
+load_data_args=False,
+load_from_cache_file=False,
+local_rank=-1,
+local_repo_path=None,
+log_level=passive,
+log_level_replica=warning,
+log_on_each_node=True,
+logging_dir=/root/mingyan/out_resume/v0-20261229-121304/runs,
+logging_first_step=True,
+logging_nan_inf_filter=True,
+logging_steps=10,
+logging_strategy=steps,
+logprobs=False,
+lora_alpha=32.0,
+lora_bias=none,
+lora_dropout=0.05,
+lora_dtype=None,
+lora_ga_batch_size=2,
+lora_ga_direction=ArB2r,
+lora_ga_iters=2,
+lora_ga_max_length=1024,
+lora_ga_scale=stable,
+lora_ga_stable_gamma=16,
+lora_rank=8,
+lorap_lr_ratio=None,
+loss_scale=default,
+loss_type=None,
+lr_scheduler_kwargs=None,
+lr_scheduler_type=cosine,
+max_epochs=None,
+max_grad_norm=1.0,
+max_length=1024,
+max_memory={},
+max_model_len=None,
+max_new_tokens=64,
+max_pixels=None,
+max_shard_size=5GB,
+max_steps=-1,
+metric_for_best_model=loss,
+model=Qwen/Qwen2-1.5B-Instruct,
+model_author=None,
+model_kwargs={},
+model_name=None,
+model_revision=None,
+model_type=qwen2,
+modules_to_save=[],
+mrl_dims=None,
+neftune_noise_alpha=None,
+new_special_tokens=[],
+norm_bbox=None,
+num_beams=1,
+num_labels=None,
+num_train_epochs=1.0,
+optim=adamw_torch_fused,
+optim_args=None,
+optim_target_modules=None,
+optimizer=None,
+output_dir=/root/mingyan/out_resume/v0-20261229-121304,
+packing=False,
+packing_length=None,
+packing_num_proc=1,
+packing_strategy=binpack,
+padding_free=False,
+padding_side=right,
+parallelism_config=None,
+per_device_eval_batch_size=1,
+per_device_train_batch_size=8,
+predict_with_generate=False,
+prediction_loss_only=False,
+preserve_thinking=None,
+problem_type=None,
+project=huggingface,
+push_to_hub=False,
+quant_bits=None,
+quant_method=None,
+ray_exp_name=None,
+reft_args=None,
+reft_intervention_type=LoreftIntervention,
+reft_layer_key=None,
+reft_layers=None,
+reft_rank=4,
+remove_unused_columns=True,
+repetition_penalty=None,
+report_to=['tensorboard'],
+response_prefix=None,
+restore_callback_states_from_checkpoint=False,
+resume_from_checkpoint=None,
+resume_only_model=False,
+rope_scaling=None,
+router_aux_loss_coef=0.0,
+run_name=/root/mingyan/out_resume/v0-20261229-121304,
+safe_serialization=True,
+save_on_each_node=False,
+save_only_model=False,
+save_steps=5.0,
+save_strategy=steps,
+save_total_limit=2,
+seed=42,
+sequence_parallel_size=1,
+shuffle_buffer_size=1000,
+skip_memory_metrics=True,
+sortish_sampler=False,
+split_dataset_ratio=0.0,
+stop_words=[],
+stopping_strategy=first_exhausted,
+stream=False,
+streaming=False,
+strict=False,
+structured_outputs_regex=None,
+swanlab_email_language=zh,
+swanlab_exp_name=None,
+swanlab_mode=cloud,
+swanlab_notification_method=None,
+swanlab_project=ms-swift,
+swanlab_receiver_email=None,
+swanlab_secret=None,
+swanlab_sender_email=None,
+swanlab_smtp_port=None,
+swanlab_smtp_server=None,
+swanlab_token=<SWANLAB_TOKEN>,
+swanlab_webhook_url=None,
+swanlab_workspace=None,
+system=None,
+target_modules=['all-linear'],
+target_parameters=None,
+target_regex=None,
+task_type=causal_lm,
+temperature=0.0,
+template=qwen,
+template_backend=swift,
+tf32=None,
+top_k=None,
+top_logprobs=None,
+top_p=None,
+torch_compile=False,
+torch_compile_backend=None,
+torch_compile_mode=None,
+torch_dtype=torch.bfloat16,
+torch_empty_cache_steps=None,
+trackio_bucket_id=None,
+trackio_space_id=None,
+trackio_static_space_id=None,
+train_dataloader_shuffle=True,
+train_sampling_strategy=random,
+trainable_parameters=[],
+trainable_parameters_regex=None,
+truncation_strategy=delete,
+trust_remote_plugins=False,
+tuner_backend=peft,
+tuner_type=lora,
+use_cache=False,
+use_chat_template=True,
+use_cpu=False,
+use_dora=False,
+use_flash_ckpt=False,
+use_galore=False,
+use_hf=False,
+use_liger_kernel=False,
+use_logits_to_keep=None,
+use_ray=False,
+use_rslora=False,
+use_swift_lora=False,
+val_dataset=[],
+val_dataset_shuffle=False,
+vera_d_initial=0.1,
+vera_dropout=0.0,
+vera_projection_prng_key=0,
+vera_rank=256,
+vit_gradient_checkpointing=True,
+vit_lr=None,
+warmup_ratio=0.0,
+warmup_steps=0,
+weight_decay=0.1,
+zero_hpz_partition_size=None,
+)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:13:05,605 | INFO    | modelscope_hub.download | Downloading 11 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.14file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.14file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[WARNING:swift] Loading config from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[WARNING:swift] Loading tokenizer/processor from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[INFO:swift] model_kwargs: {'device_map': 'cuda:0', 'dtype': torch.bfloat16}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   8%|▊         | 28/338 [00:00<00:01, 267.49it/s]Loading weights:  31%|███       | 105/338 [00:00<00:00, 557.38it/s]Loading weights:  55%|█████▍    | 185/338 [00:00<00:00, 656.71it/s]Loading weights:  78%|███████▊  | 265/338 [00:00<00:00, 702.15it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 681.88it/s]
+[INFO:swift] model_info: ModelInfo(model_type='qwen2', model_dir='/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master', torch_dtype=torch.bfloat16, max_model_len=32768, quant_method=None, quant_bits=None, rope_scaling={'rope_theta': 1000000.0, 'rope_type': 'default'}, is_moe_model=False, is_multimodal=False, config=Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.20.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+, task_type='causal_lm', num_labels=None)
+[INFO:swift] model.generation_config: GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": false,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "length_penalty": 1.0,
+  "max_new_tokens": 64,
+  "num_beams": 1,
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.1,
+  "temperature": 1.0,
+  "top_k": 50,
+  "top_p": 1.0
+}
+
+[INFO:swift] default_system: 'You are a helpful assistant.'
+[INFO:swift] max_length: 1024
+[INFO:swift] response_prefix: None
+[INFO:swift] agent_template: hermes
+[INFO:swift] Start time of running main: 2026-12-29 12:13:08.806548
+[INFO:swift] swift.__version__: 4.6.2
+[INFO:swift] Downloading the dataset from ModelScope, dataset_id: AI-ModelScope/alpaca-gpt4-data-zh
+Map (num_proc=1): 100%|██████████| 48818/48818 [00:00<?, ? examples/s]Map (num_proc=1): 51818 examples [00:00, 25264.71 examples/s]         Map (num_proc=1): 58818 examples [00:00, 45972.17 examples/s]Map (num_proc=1): 65818 examples [00:00, 53120.19 examples/s]Map (num_proc=1): 73818 examples [00:00, 57170.37 examples/s]Map (num_proc=1): 81818 examples [00:00, 59153.43 examples/s]Map (num_proc=1): 89818 examples [00:00, 60515.57 examples/s]Map (num_proc=1): 97636 examples [00:01, 37495.40 examples/s]Map (num_proc=1): 97636 examples [00:01, 40333.85 examples/s]
+Map (num_proc=1):   0%|          | 0/500 [00:00<?, ? examples/s][2026-12-29 12:13:18] ✗ 第 1 次异常退出（rc=137），准备续训
+Map (num_proc=1): 100%|██████████| 500/500 [00:02<00:00, 200.23 examples/s]Map (num_proc=1): 100%|██████████| 500/500 [00:02<00:00, 191.51 examples/s]
+[INFO:swift] train_dataset: Dataset({
+    features: ['messages', 'dataset', 'lengths'],
+    num_rows: 500
+})
+[INFO:swift] val_dataset: None
+[INFO:swift] [INPUT_IDS] [151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 6, 43296, 6, 115452, 102021, 109963, 27733, 99689, 11319, 151645, 198, 151644, 77091, 198, 1, 33979, 1, 54851, 46944, 100992, 52853, 27733, 99689, 3837, 51463, 100560, 71618, 5373, 115537, 5373, 112198, 100421, 1773, 113667, 51463, 101099, 67338, 112263, 115267, 33108, 37029, 101102, 100560, 71618, 3837, 73670, 113694, 100421, 3837, 99321, 103388, 100421, 3837, 100631, 99321, 99885, 100696, 100421, 1773, 151645, 198]
+[INFO:swift] [INPUT] <|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+'jump'这个词是什么类型的动词？<|im_end|>
+<|im_start|>assistant
+"Jump" 是一个不及物动词，表示跃起、跳跃、蹦跳。它可以表示身体通过弯曲膝盖和使用力量跃起，可以往上跳，往远处跳，或者往任何方向跳。<|im_end|>
+
+[INFO:swift] [LABELS_IDS] [-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 1, 33979, 1, 54851, 46944, 100992, 52853, 27733, 99689, 3837, 51463, 100560, 71618, 5373, 115537, 5373, 112198, 100421, 1773, 113667, 51463, 101099, 67338, 112263, 115267, 33108, 37029, 101102, 100560, 71618, 3837, 73670, 113694, 100421, 3837, 99321, 103388, 100421, 3837, 100631, 99321, 99885, 100696, 100421, 1773, 151645, 198]
+[INFO:swift] [LABELS] [-100 * 28]"Jump" 是一个不及物动词，表示跃起、跳跃、蹦跳。它可以表示身体通过弯曲膝盖和使用力量跃起，可以往上跳，往远处跳，或者往任何方向跳。<|im_end|>
+
+[INFO:swift] Dataset Token Length: 164.818000±92.755231, min=33.000000, max=488.000000, size=500
+[INFO:swift] The SftArguments will be saved in: /root/mingyan/out_resume/v0-20261229-121304/args.json
+[INFO:swift] lora_config: LoraConfig(task_type='CAUSAL_LM', peft_type=<PeftType.LORA: 'LORA'>, auto_mapping=None, peft_version='0.21.3', base_model_name_or_path='/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master', revision=None, inference_mode=False, r=8, target_modules={'down_proj', 'k_proj', 'gate_proj', 'v_proj', 'q_proj', 'o_proj', 'up_proj'}, exclude_modules=None, lora_alpha=32.0, lora_dropout=0.05, fan_in_fan_out=False, bias='none', use_rslora=False, modules_to_save=[], init_lora_weights=True, layers_to_transform=None, layers_pattern=None, rank_pattern={}, alpha_pattern={}, megatron_config=None, megatron_core='megatron.core', trainable_token_indices=None, loftq_config={}, eva_config=None, corda_config=None, lora_ga_config=None, use_dora=False, velora_config=None, alora_invocation_tokens=None, use_qalora=False, qalora_group_size=16, monteclora_config=None, layer_replication=None, runtime_config=LoraRuntimeConfig(ephemeral_gpu_offload=False), lora_bias=False, target_parameters=None, use_bdlora=None, arrow_config=None, kasa_config=None, ensure_weight_tying=False, lora_dtype=None, lorap_lr_ratio=None, lorap_emb_lr=1e-06)
+[INFO:swift] model: PeftModelForCausalLM(
+  (base_model): LoraModel(
+    (model): Qwen2ForCausalLM(
+      (model): Qwen2Model(
+        (embed_tokens): Embedding(151936, 1536)
+        (layers): ModuleList(
+          (0-27): 28 x Qwen2DecoderLayer(
+            (self_attn): Qwen2Attention(
+              (q_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=1536, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (k_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=256, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=256, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (v_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=256, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=256, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (o_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=1536, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+            )
+            (mlp): Qwen2MLP(
+              (gate_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=8960, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=8960, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (up_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=8960, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=8960, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (down_proj): lora.Linear(
+                (base_layer): Linear(in_features=8960, out_features=1536, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=8960, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (act_fn): SiLUActivation()
+            )
+            (input_layernorm): Qwen2RMSNorm((1536,), eps=1e-06)
+            (post_attention_layernorm): Qwen2RMSNorm((1536,), eps=1e-06)
+          )
+        )
+        (norm): Qwen2RMSNorm((1536,), eps=1e-06)
+        (rotary_emb): Qwen2RotaryEmbedding()
+      )
+      (lm_head): Linear(in_features=1536, out_features=151936, bias=False)
+    )
+  )
+)
+[INFO:swift] model_parameter_info: PeftModelForCausalLM: 1552.9467M Params (9.2324M Trainable [0.5945%]), 0.0001M Buffers.
+[INFO:swift] use_reentrant: True
+[INFO:swift] The logging file will be saved in: /root/mingyan/out_resume/v0-20261229-121304/logging.jsonl
+Train:   0%|          | 0/32 [00:00<?, ?it/s][INFO:swift] use_logits_to_keep: True
+Train:   3%|▎         | 1/32 [00:01<00:39,  1.27s/it]                                                     Train:   3%|▎         | 1/32 [00:01<00:39,  1.27s/it]Train:   3%|▎         | 1/32 [00:01<00:39,  1.27s/it]Train:   6%|▋         | 2/32 [00:01<00:28,  1.06it/s]Train:   9%|▉         | 3/32 [00:02<00:25,  1.14it/s]Train:  12%|█▎        | 4/32 [00:03<00:23,  1.19it/s]Train:  16%|█▌        | 5/32 [00:04<00:21,  1.23it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-5
+Train:  19%|█▉        | 6/32 [00:05<00:22,  1.16it/s]Train:  22%|██▏       | 7/32 [00:05<00:19,  1.28it/s]Train:  25%|██▌       | 8/32 [00:06<00:18,  1.30it/s]Train:  28%|██▊       | 9/32 [00:07<00:17,  1.34it/s]Train:  31%|███▏      | 10/32 [00:07<00:15,  1.39it/s]                                                      Train:  31%|███▏      | 10/32 [00:08<00:15,  1.39it/s]Train:  31%|███▏      | 10/32 [00:08<00:15,  1.39it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-10
+[W1229 12:13:29.783368356 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1847590912 bytes (free: 198967296, total: 25252724736).
+Train:  34%|███▍      | 11/32 [00:09<00:19,  1.09it/s]Train:  38%|███▊      | 12/32 [00:10<00:17,  1.16it/s]Train:  41%|████      | 13/32 [00:10<00:15,  1.25it/s]Train:  44%|████▍     | 14/32 [00:11<00:13,  1.34it/s]Train:  47%|████▋     | 15/32 [00:12<00:12,  1.33it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-15
+Train:  50%|█████     | 16/32 [00:13<00:13,  1.20it/s]Train:  53%|█████▎    | 17/32 [00:13<00:11,  1.27it/s]Train:  56%|█████▋    | 18/32 [00:14<00:11,  1.27it/s]Train:  59%|█████▉    | 19/32 [00:15<00:10,  1.28it/s]Train:  62%|██████▎   | 20/32 [00:16<00:08,  1.36it/s]                                                      Train:  62%|██████▎   | 20/32 [00:16<00:08,  1.36it/s]Train:  62%|██████▎   | 20/32 [00:16<00:08,  1.36it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-20
+Train:  66%|██████▌   | 21/32 [00:17<00:09,  1.13it/s][2026-12-29 12:13:38] ▶ 训练开始（第 2 次，epoch=1 bs=8 ga=2 len=1024）
+Train:  69%|██████▉   | 22/32 [00:18<00:08,  1.14it/s]Train:  72%|███████▏  | 23/32 [00:18<00:07,  1.21it/s]run sh: `/usr/bin/python3 /usr/local/lib/python3.10/dist-packages/swift/cli/sft.py --model Qwen/Qwen2-1.5B-Instruct --tuner_type lora --dataset AI-ModelScope/alpaca-gpt4-data-zh#500 --num_train_epochs 1 --per_device_train_batch_size 8 --gradient_accumulation_steps 2 --max_length 1024 --torch_dtype bfloat16 --output_dir /root/mingyan/out_resume --logging_steps 10 --save_steps 5 --save_total_limit 2`
+Train:  75%|███████▌  | 24/32 [00:19<00:06,  1.26it/s]Train:  78%|███████▊  | 25/32 [00:20<00:05,  1.26it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-25
+Train:  81%|████████▏ | 26/32 [00:21<00:05,  1.10it/s]Train:  84%|████████▍ | 27/32 [00:22<00:04,  1.09it/s]Train:  88%|████████▊ | 28/32 [00:23<00:03,  1.18it/s]Train:  91%|█████████ | 29/32 [00:23<00:02,  1.19it/s][INFO:swift] Successfully registered `/usr/local/lib/python3.10/dist-packages/swift/dataset/data/dataset_info.json`.
+/usr/local/lib/python3.10/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+Train:  94%|█████████▍| 30/32 [00:24<00:01,  1.25it/s]                                                      Train:  94%|█████████▍| 30/32 [00:24<00:01,  1.25it/s]Train:  94%|█████████▍| 30/32 [00:24<00:01,  1.25it/s]2026-12-29 12:13:45,509 | INFO    | modelscope_hub.download | Downloading 10 files from Qwen/Qwen2-1.5B-Instruct@master
+[INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-30
+Downloading:   0%|          | 0/10 [00:00<?, ?file/s]Downloading: 100%|██████████| 10/10 [00:00<00:00, 856.99file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting args.lazy_tokenize: False
+[INFO:swift] Setting args.dataloader_num_workers: 1
+[INFO:swift] output_dir: /root/mingyan/out_resume/v1-20261229-121345
+[INFO:swift] args: SftArguments(
+acc_strategy=token,
+accelerator_config={'dispatch_batches': False},
+adalora_beta1=0.85,
+adalora_beta2=0.85,
+adalora_deltaT=1,
+adalora_init_r=12,
+adalora_orth_reg_weight=0.5,
+adalora_target_r=8,
+adalora_tfinal=0,
+adalora_tinit=0,
+adam_beta1=0.9,
+adam_beta2=0.95,
+adam_epsilon=1e-08,
+adapter_act=gelu,
+adapter_length=128,
+adapters=[],
+add_non_thinking_prefix=True,
+add_version=True,
+agent_template=None,
+aligner_lr=None,
+attn_impl=None,
+auto_find_batch_size=False,
+average_tokens_across_devices=True,
+batch_eval_metrics=False,
+bf16=True,
+bf16_full_eval=False,
+bnb_4bit_compute_dtype=torch.bfloat16,
+bnb_4bit_quant_storage=None,
+bnb_4bit_quant_type=nf4,
+bnb_4bit_use_double_quant=True,
+boft_block_num=0,
+boft_block_size=4,
+boft_dropout=0.0,
+boft_n_butterfly_factor=1,
+cached_dataset=[],
+cached_val_dataset=[],
+callbacks=[],
+check_model=True,
+columns={},
+create_checkpoint_symlink=False,
+custom_dataset_info=[],
+custom_register_path=[],
+data_seed=42,
+dataloader_drop_last=False,
+dataloader_in_order=True,
+dataloader_multiprocessing_context=None,
+dataloader_num_workers=None,
+dataloader_persistent_workers=True,
+dataloader_pin_memory=True,
+dataloader_prefetch_factor=None,
+dataset=['AI-ModelScope/alpaca-gpt4-data-zh#500'],
+dataset_num_proc=1,
+dataset_shuffle=True,
+ddp_backend=None,
+ddp_broadcast_buffers=None,
+ddp_bucket_cap_mb=None,
+ddp_find_unused_parameters=None,
+ddp_static_graph=None,
+ddp_timeout=18000000,
+debug=None,
+decision_drop_instructions=0.0,
+decision_shuffle_fields=False,
+decision_state_as_text=0.0,
+decision_subsample_options=0,
+deepspeed=None,
+deepspeed_autotp_size=None,
+device_groups=None,
+device_map=None,
+disable_auto_column_mapping=False,
+disable_ignore_empty_think=False,
+disable_tqdm=None,
+do_eval=False,
+do_predict=False,
+do_train=False,
+download_mode=reuse_dataset_if_exists,
+ds3_gather_for_generation=True,
+early_stop_interval=None,
+enable_channel_loss=False,
+enable_dft_loss=False,
+enable_jit_checkpoint=False,
+enable_npu_model_patch=True,
+enable_thinking=None,
+entropack_linear_type=None,
+entropack_target_bpp=None,
+eval_accumulation_steps=None,
+eval_dataset=[],
+eval_dataset_args=None,
+eval_delay=0,
+eval_do_concat_batches=True,
+eval_generation_config=None,
+eval_limit=None,
+eval_metric=None,
+eval_on_start=False,
+eval_steps=5.0,
+eval_strategy=no,
+eval_use_evalscope=False,
+eval_use_gather_object=False,
+experts_impl=None,
+external_plugins=[],
+extra_eval_args=None,
+fourier_n_frequency=2000,
+fourier_scaling=300.0,
+fp16=False,
+fp16_full_eval=False,
+freeze_aligner=True,
+freeze_llm=False,
+freeze_parameters=[],
+freeze_parameters_ratio=0.0,
+freeze_parameters_regex=None,
+freeze_vit=True,
+fsdp=[],
+fsdp_config=None,
+full_determinism=False,
+galore_cos_threshold=0.4,
+galore_gamma_proj=2,
+galore_optim_per_parameter=False,
+galore_proj_bits=4,
+galore_proj_group_size=256,
+galore_proj_quant=False,
+galore_proj_type=std,
+galore_quantization=False,
+galore_queue_size=5,
+galore_rank=128,
+galore_scale=1.0,
+galore_target_modules=None,
+galore_update_proj_gap=50,
+galore_with_embedding=False,
+generation_config=None,
+generation_max_length=None,
+generation_num_beams=None,
+gradient_accumulation_steps=2,
+gradient_checkpointing=True,
+gradient_checkpointing_kwargs=None,
+greater_is_better=False,
+group_by_length=False,
+hqq_axis=None,
+hub_always_push=False,
+hub_model_id=None,
+hub_private_repo=None,
+hub_revision=None,
+hub_strategy=every_save,
+hub_token=<HUB_TOKEN>,
+ignore_args_error=False,
+ignore_data_skip=False,
+include_for_metrics=[],
+include_num_input_tokens_seen=False,
+init_strategy=None,
+init_weights=True,
+interleave_prob=None,
+is_binary_loss_scale=None,
+label_names=None,
+label_smoothing_factor=0.0,
+lazy_tokenize=False,
+learning_rate=0.0001,
+length_column_name=length,
+liger_kernel_config=None,
+lisa_activated_layers=0,
+lisa_step_interval=20,
+llamapro_num_groups=None,
+llamapro_num_new_blocks=4,
+load_args=False,
+load_best_model_at_end=False,
+load_data_args=False,
+load_from_cache_file=False,
+local_rank=-1,
+local_repo_path=None,
+log_level=passive,
+log_level_replica=warning,
+log_on_each_node=True,
+logging_dir=/root/mingyan/out_resume/v1-20261229-121345/runs,
+logging_first_step=True,
+logging_nan_inf_filter=True,
+logging_steps=10,
+logging_strategy=steps,
+logprobs=False,
+lora_alpha=32.0,
+lora_bias=none,
+lora_dropout=0.05,
+lora_dtype=None,
+lora_ga_batch_size=2,
+lora_ga_direction=ArB2r,
+lora_ga_iters=2,
+lora_ga_max_length=1024,
+lora_ga_scale=stable,
+lora_ga_stable_gamma=16,
+lora_rank=8,
+lorap_lr_ratio=None,
+loss_scale=default,
+loss_type=None,
+lr_scheduler_kwargs=None,
+lr_scheduler_type=cosine,
+max_epochs=None,
+max_grad_norm=1.0,
+max_length=1024,
+max_memory={},
+max_model_len=None,
+max_new_tokens=64,
+max_pixels=None,
+max_shard_size=5GB,
+max_steps=-1,
+metric_for_best_model=loss,
+model=Qwen/Qwen2-1.5B-Instruct,
+model_author=None,
+model_kwargs={},
+model_name=None,
+model_revision=None,
+model_type=qwen2,
+modules_to_save=[],
+mrl_dims=None,
+neftune_noise_alpha=None,
+new_special_tokens=[],
+norm_bbox=None,
+num_beams=1,
+num_labels=None,
+num_train_epochs=1.0,
+optim=adamw_torch_fused,
+optim_args=None,
+optim_target_modules=None,
+optimizer=None,
+output_dir=/root/mingyan/out_resume/v1-20261229-121345,
+packing=False,
+packing_length=None,
+packing_num_proc=1,
+packing_strategy=binpack,
+padding_free=False,
+padding_side=right,
+parallelism_config=None,
+per_device_eval_batch_size=1,
+per_device_train_batch_size=8,
+predict_with_generate=False,
+prediction_loss_only=False,
+preserve_thinking=None,
+problem_type=None,
+project=huggingface,
+push_to_hub=False,
+quant_bits=None,
+quant_method=None,
+ray_exp_name=None,
+reft_args=None,
+reft_intervention_type=LoreftIntervention,
+reft_layer_key=None,
+reft_layers=None,
+reft_rank=4,
+remove_unused_columns=True,
+repetition_penalty=None,
+report_to=['tensorboard'],
+response_prefix=None,
+restore_callback_states_from_checkpoint=False,
+resume_from_checkpoint=None,
+resume_only_model=False,
+rope_scaling=None,
+router_aux_loss_coef=0.0,
+run_name=/root/mingyan/out_resume/v1-20261229-121345,
+safe_serialization=True,
+save_on_each_node=False,
+save_only_model=False,
+save_steps=5.0,
+save_strategy=steps,
+save_total_limit=2,
+seed=42,
+sequence_parallel_size=1,
+shuffle_buffer_size=1000,
+skip_memory_metrics=True,
+sortish_sampler=False,
+split_dataset_ratio=0.0,
+stop_words=[],
+stopping_strategy=first_exhausted,
+stream=False,
+streaming=False,
+strict=False,
+structured_outputs_regex=None,
+swanlab_email_language=zh,
+swanlab_exp_name=None,
+swanlab_mode=cloud,
+swanlab_notification_method=None,
+swanlab_project=ms-swift,
+swanlab_receiver_email=None,
+swanlab_secret=None,
+swanlab_sender_email=None,
+swanlab_smtp_port=None,
+swanlab_smtp_server=None,
+swanlab_token=<SWANLAB_TOKEN>,
+swanlab_webhook_url=None,
+swanlab_workspace=None,
+system=None,
+target_modules=['all-linear'],
+target_parameters=None,
+target_regex=None,
+task_type=causal_lm,
+temperature=0.0,
+template=qwen,
+template_backend=swift,
+tf32=None,
+top_k=None,
+top_logprobs=None,
+top_p=None,
+torch_compile=False,
+torch_compile_backend=None,
+torch_compile_mode=None,
+torch_dtype=torch.bfloat16,
+torch_empty_cache_steps=None,
+trackio_bucket_id=None,
+trackio_space_id=None,
+trackio_static_space_id=None,
+train_dataloader_shuffle=True,
+train_sampling_strategy=random,
+trainable_parameters=[],
+trainable_parameters_regex=None,
+truncation_strategy=delete,
+trust_remote_plugins=False,
+tuner_backend=peft,
+tuner_type=lora,
+use_cache=False,
+use_chat_template=True,
+use_cpu=False,
+use_dora=False,
+use_flash_ckpt=False,
+use_galore=False,
+use_hf=False,
+use_liger_kernel=False,
+use_logits_to_keep=None,
+use_ray=False,
+use_rslora=False,
+use_swift_lora=False,
+val_dataset=[],
+val_dataset_shuffle=False,
+vera_d_initial=0.1,
+vera_dropout=0.0,
+vera_projection_prng_key=0,
+vera_rank=256,
+vit_gradient_checkpointing=True,
+vit_lr=None,
+warmup_ratio=0.0,
+warmup_steps=0,
+weight_decay=0.1,
+zero_hpz_partition_size=None,
+)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:13:46,254 | INFO    | modelscope_hub.download | Downloading 11 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Train:  97%|█████████▋| 31/32 [00:25<00:00,  1.06it/s]Train: 100%|██████████| 32/32 [00:26<00:00,  1.33it/s][INFO:swift] Saving model checkpoint to /root/mingyan/out_resume/v0-20261229-121304/checkpoint-32
+                                                      Train: 100%|██████████| 32/32 [00:26<00:00,  1.33it/s]Train: 100%|██████████| 32/32 [00:26<00:00,  1.33it/s]Train: 100%|██████████| 32/32 [00:26<00:00,  1.20it/s]
+[INFO:swift] last_model_checkpoint: /root/mingyan/out_resume/v0-20261229-121304/checkpoint-32
+[INFO:swift] best_model_checkpoint: None
+[INFO:swift] images_dir: /root/mingyan/out_resume/v0-20261229-121304/images
+[INFO:swift] End time of running main: 2026-12-29 12:13:48.148376
+{'loss': '1.522', 'grad_norm': '0.6719', 'learning_rate': '9.976e-05', 'token_acc': '0.6135', 'epoch': '0.03175', 'global_step/max_steps': '1/32', 'elapsed_time': '1s', 'remaining_time': '39s', 'memory(GiB)': '10.97', 'train_speed(s/it)': '1.271'}
+{'loss': '1.64', 'grad_norm': '0.6723', 'learning_rate': '7.778e-05', 'token_acc': '0.583', 'epoch': '0.3175', 'global_step/max_steps': '10/32', 'elapsed_time': '8s', 'remaining_time': '18s', 'memory(GiB)': '22.86', 'train_speed(s/it)': '0.8'}
+{'loss': '1.564', 'grad_norm': '0.8197', 'learning_rate': '3.087e-05', 'token_acc': '0.6037', 'epoch': '0.6349', 'global_step/max_steps': '20/32', 'elapsed_time': '16s', 'remaining_time': '10s', 'memory(GiB)': '22.86', 'train_speed(s/it)': '0.8025'}
+{'loss': '1.512', 'grad_norm': '0.7761', 'learning_rate': '9.6e-07', 'token_acc': '0.6185', 'epoch': '0.9524', 'global_step/max_steps': '30/32', 'elapsed_time': '25s', 'remaining_time': '2s', 'memory(GiB)': '22.86', 'train_speed(s/it)': '0.8233'}
+{'train_runtime': '26.59', 'train_samples_per_second': '18.8', 'train_steps_per_second': '1.203', 'train_loss': '1.558', 'token_acc': '0.6041', 'epoch': '1', 'global_step/max_steps': '32/32', 'elapsed_time': '27s', 'remaining_time': '0s', 'memory(GiB)': '22.86', 'train_speed(s/it)': '0.8308'}
+Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.14file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.14file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[WARNING:swift] Loading config from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[WARNING:swift] Loading tokenizer/processor from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[INFO:swift] model_kwargs: {'device_map': 'cuda:0', 'dtype': torch.bfloat16}
+[W1229 12:13:48.432773125 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3089104896 bytes (free: 1235681280, total: 25252724736).
+[W1229 12:13:48.432943668 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3089104896 bytes (free: 1235681280, total: 25252724736).
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/swift/cli/sft.py", line 20, in <module>
+    sft_main()
+  File "/usr/local/lib/python3.10/dist-packages/swift/pipelines/train/sft.py", line 345, in sft_main
+    return SwiftSft(args).main()
+  File "/usr/local/lib/python3.10/dist-packages/swift/pipelines/train/sft.py", line 30, in __init__
+    self._prepare_model_tokenizer()
+  File "/usr/local/lib/python3.10/dist-packages/swift/ray_utils/base.py", line 168, in wrapper
+    return func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/swift/pipelines/train/sft.py", line 54, in _prepare_model_tokenizer
+    self.model, self.processor = args.get_model_processor(**kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/swift/arguments/base_args/base_args.py", line 427, in get_model_processor
+    return get_model_processor(**res)
+  File "/usr/local/lib/python3.10/dist-packages/swift/model/register.py", line 675, in get_model_processor
+    return loader.load()
+  File "/usr/local/lib/python3.10/dist-packages/swift/model/register.py", line 522, in load
+    model, processor = self._get_model_processor(model_dir, config)
+  File "/usr/local/lib/python3.10/dist-packages/swift/model/register.py", line 512, in _get_model_processor
+    model = self.get_model(model_dir, config, processor, self.model_kwargs.copy())
+  File "/usr/local/lib/python3.10/dist-packages/swift/model/register.py", line 341, in get_model
+    model = auto_model_cls.from_pretrained(
+  File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 411, in from_pretrained
+    return model_class.from_pretrained(
+  File "/usr/local/lib/python3.10/dist-packages/swift/model/patcher.py", line 494, in _new_from_pretrained
+    model = from_pretrained(cls, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/transformers/modeling_utils.py", line 4353, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(
+  File "/usr/local/lib/python3.10/dist-packages/transformers/modeling_utils.py", line 4435, in _load_pretrained_model
+    caching_allocator_warmup(model, expanded_device_map, load_config.hf_quantizer)
+  File "/usr/local/lib/python3.10/dist-packages/transformers/modeling_utils.py", line 5118, in caching_allocator_warmup
+    _ = torch.empty(int(byte_count // 2), dtype=torch.float16, device=device, requires_grad=False)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.88 GiB. GPU 0 has a total capacity of 23.52 GiB of which 1.15 GiB is free. Process 53408 has 21.98 GiB memory in use. Including non-PyTorch memory, this process has 386.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[2026-12-29 12:13:50] ✗ 第 2 次异常退出（rc=1），准备续训
+[2026-12-29 12:14:10] ▶ 训练开始（第 3 次，epoch=1 bs=8 ga=2 len=1024）
+run sh: `/usr/bin/python3 /usr/local/lib/python3.10/dist-packages/swift/cli/sft.py --model Qwen/Qwen2-1.5B-Instruct --tuner_type lora --dataset AI-ModelScope/alpaca-gpt4-data-zh#500 --num_train_epochs 1 --per_device_train_batch_size 8 --gradient_accumulation_steps 2 --max_length 1024 --torch_dtype bfloat16 --output_dir /root/mingyan/out_resume --logging_steps 10 --save_steps 5 --save_total_limit 2 --resume_from_checkpoint /root/mingyan/out_resume/v0-20261229-121304/checkpoint-32`
+[INFO:swift] Successfully registered `/usr/local/lib/python3.10/dist-packages/swift/dataset/data/dataset_info.json`.
+/usr/local/lib/python3.10/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:14:19,470 | INFO    | modelscope_hub.download | Downloading 10 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/10 [00:00<?, ?file/s]Downloading: 100%|██████████| 10/10 [00:00<00:00, 963.92file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting args.lazy_tokenize: False
+[INFO:swift] Setting args.dataloader_num_workers: 1
+[INFO:swift] output_dir: /root/mingyan/out_resume/v2-20261229-121419
+[INFO:swift] args: SftArguments(
+acc_strategy=token,
+accelerator_config={'dispatch_batches': False},
+adalora_beta1=0.85,
+adalora_beta2=0.85,
+adalora_deltaT=1,
+adalora_init_r=12,
+adalora_orth_reg_weight=0.5,
+adalora_target_r=8,
+adalora_tfinal=0,
+adalora_tinit=0,
+adam_beta1=0.9,
+adam_beta2=0.95,
+adam_epsilon=1e-08,
+adapter_act=gelu,
+adapter_length=128,
+adapters=[],
+add_non_thinking_prefix=True,
+add_version=True,
+agent_template=None,
+aligner_lr=None,
+attn_impl=None,
+auto_find_batch_size=False,
+average_tokens_across_devices=True,
+batch_eval_metrics=False,
+bf16=True,
+bf16_full_eval=False,
+bnb_4bit_compute_dtype=torch.bfloat16,
+bnb_4bit_quant_storage=None,
+bnb_4bit_quant_type=nf4,
+bnb_4bit_use_double_quant=True,
+boft_block_num=0,
+boft_block_size=4,
+boft_dropout=0.0,
+boft_n_butterfly_factor=1,
+cached_dataset=[],
+cached_val_dataset=[],
+callbacks=[],
+check_model=True,
+columns={},
+create_checkpoint_symlink=False,
+custom_dataset_info=[],
+custom_register_path=[],
+data_seed=42,
+dataloader_drop_last=False,
+dataloader_in_order=True,
+dataloader_multiprocessing_context=None,
+dataloader_num_workers=None,
+dataloader_persistent_workers=True,
+dataloader_pin_memory=True,
+dataloader_prefetch_factor=None,
+dataset=['AI-ModelScope/alpaca-gpt4-data-zh#500'],
+dataset_num_proc=1,
+dataset_shuffle=True,
+ddp_backend=None,
+ddp_broadcast_buffers=None,
+ddp_bucket_cap_mb=None,
+ddp_find_unused_parameters=None,
+ddp_static_graph=None,
+ddp_timeout=18000000,
+debug=None,
+decision_drop_instructions=0.0,
+decision_shuffle_fields=False,
+decision_state_as_text=0.0,
+decision_subsample_options=0,
+deepspeed=None,
+deepspeed_autotp_size=None,
+device_groups=None,
+device_map=None,
+disable_auto_column_mapping=False,
+disable_ignore_empty_think=False,
+disable_tqdm=None,
+do_eval=False,
+do_predict=False,
+do_train=False,
+download_mode=reuse_dataset_if_exists,
+ds3_gather_for_generation=True,
+early_stop_interval=None,
+enable_channel_loss=False,
+enable_dft_loss=False,
+enable_jit_checkpoint=False,
+enable_npu_model_patch=True,
+enable_thinking=None,
+entropack_linear_type=None,
+entropack_target_bpp=None,
+eval_accumulation_steps=None,
+eval_dataset=[],
+eval_dataset_args=None,
+eval_delay=0,
+eval_do_concat_batches=True,
+eval_generation_config=None,
+eval_limit=None,
+eval_metric=None,
+eval_on_start=False,
+eval_steps=5.0,
+eval_strategy=no,
+eval_use_evalscope=False,
+eval_use_gather_object=False,
+experts_impl=None,
+external_plugins=[],
+extra_eval_args=None,
+fourier_n_frequency=2000,
+fourier_scaling=300.0,
+fp16=False,
+fp16_full_eval=False,
+freeze_aligner=True,
+freeze_llm=False,
+freeze_parameters=[],
+freeze_parameters_ratio=0.0,
+freeze_parameters_regex=None,
+freeze_vit=True,
+fsdp=[],
+fsdp_config=None,
+full_determinism=False,
+galore_cos_threshold=0.4,
+galore_gamma_proj=2,
+galore_optim_per_parameter=False,
+galore_proj_bits=4,
+galore_proj_group_size=256,
+galore_proj_quant=False,
+galore_proj_type=std,
+galore_quantization=False,
+galore_queue_size=5,
+galore_rank=128,
+galore_scale=1.0,
+galore_target_modules=None,
+galore_update_proj_gap=50,
+galore_with_embedding=False,
+generation_config=None,
+generation_max_length=None,
+generation_num_beams=None,
+gradient_accumulation_steps=2,
+gradient_checkpointing=True,
+gradient_checkpointing_kwargs=None,
+greater_is_better=False,
+group_by_length=False,
+hqq_axis=None,
+hub_always_push=False,
+hub_model_id=None,
+hub_private_repo=None,
+hub_revision=None,
+hub_strategy=every_save,
+hub_token=<HUB_TOKEN>,
+ignore_args_error=False,
+ignore_data_skip=False,
+include_for_metrics=[],
+include_num_input_tokens_seen=False,
+init_strategy=None,
+init_weights=True,
+interleave_prob=None,
+is_binary_loss_scale=None,
+label_names=None,
+label_smoothing_factor=0.0,
+lazy_tokenize=False,
+learning_rate=0.0001,
+length_column_name=length,
+liger_kernel_config=None,
+lisa_activated_layers=0,
+lisa_step_interval=20,
+llamapro_num_groups=None,
+llamapro_num_new_blocks=4,
+load_args=False,
+load_best_model_at_end=False,
+load_data_args=False,
+load_from_cache_file=False,
+local_rank=-1,
+local_repo_path=None,
+log_level=passive,
+log_level_replica=warning,
+log_on_each_node=True,
+logging_dir=/root/mingyan/out_resume/v2-20261229-121419/runs,
+logging_first_step=True,
+logging_nan_inf_filter=True,
+logging_steps=10,
+logging_strategy=steps,
+logprobs=False,
+lora_alpha=32.0,
+lora_bias=none,
+lora_dropout=0.05,
+lora_dtype=None,
+lora_ga_batch_size=2,
+lora_ga_direction=ArB2r,
+lora_ga_iters=2,
+lora_ga_max_length=1024,
+lora_ga_scale=stable,
+lora_ga_stable_gamma=16,
+lora_rank=8,
+lorap_lr_ratio=None,
+loss_scale=default,
+loss_type=None,
+lr_scheduler_kwargs=None,
+lr_scheduler_type=cosine,
+max_epochs=None,
+max_grad_norm=1.0,
+max_length=1024,
+max_memory={},
+max_model_len=None,
+max_new_tokens=64,
+max_pixels=None,
+max_shard_size=5GB,
+max_steps=-1,
+metric_for_best_model=loss,
+model=Qwen/Qwen2-1.5B-Instruct,
+model_author=None,
+model_kwargs={},
+model_name=None,
+model_revision=None,
+model_type=qwen2,
+modules_to_save=[],
+mrl_dims=None,
+neftune_noise_alpha=None,
+new_special_tokens=[],
+norm_bbox=None,
+num_beams=1,
+num_labels=None,
+num_train_epochs=1.0,
+optim=adamw_torch_fused,
+optim_args=None,
+optim_target_modules=None,
+optimizer=None,
+output_dir=/root/mingyan/out_resume/v2-20261229-121419,
+packing=False,
+packing_length=None,
+packing_num_proc=1,
+packing_strategy=binpack,
+padding_free=False,
+padding_side=right,
+parallelism_config=None,
+per_device_eval_batch_size=1,
+per_device_train_batch_size=8,
+predict_with_generate=False,
+prediction_loss_only=False,
+preserve_thinking=None,
+problem_type=None,
+project=huggingface,
+push_to_hub=False,
+quant_bits=None,
+quant_method=None,
+ray_exp_name=None,
+reft_args=None,
+reft_intervention_type=LoreftIntervention,
+reft_layer_key=None,
+reft_layers=None,
+reft_rank=4,
+remove_unused_columns=True,
+repetition_penalty=None,
+report_to=['tensorboard'],
+response_prefix=None,
+restore_callback_states_from_checkpoint=False,
+resume_from_checkpoint=/root/mingyan/out_resume/v0-20261229-121304/checkpoint-32,
+resume_only_model=False,
+rope_scaling=None,
+router_aux_loss_coef=0.0,
+run_name=/root/mingyan/out_resume/v2-20261229-121419,
+safe_serialization=True,
+save_on_each_node=False,
+save_only_model=False,
+save_steps=5.0,
+save_strategy=steps,
+save_total_limit=2,
+seed=42,
+sequence_parallel_size=1,
+shuffle_buffer_size=1000,
+skip_memory_metrics=True,
+sortish_sampler=False,
+split_dataset_ratio=0.0,
+stop_words=[],
+stopping_strategy=first_exhausted,
+stream=False,
+streaming=False,
+strict=False,
+structured_outputs_regex=None,
+swanlab_email_language=zh,
+swanlab_exp_name=None,
+swanlab_mode=cloud,
+swanlab_notification_method=None,
+swanlab_project=ms-swift,
+swanlab_receiver_email=None,
+swanlab_secret=None,
+swanlab_sender_email=None,
+swanlab_smtp_port=None,
+swanlab_smtp_server=None,
+swanlab_token=<SWANLAB_TOKEN>,
+swanlab_webhook_url=None,
+swanlab_workspace=None,
+system=None,
+target_modules=['all-linear'],
+target_parameters=None,
+target_regex=None,
+task_type=causal_lm,
+temperature=0.0,
+template=qwen,
+template_backend=swift,
+tf32=None,
+top_k=None,
+top_logprobs=None,
+top_p=None,
+torch_compile=False,
+torch_compile_backend=None,
+torch_compile_mode=None,
+torch_dtype=torch.bfloat16,
+torch_empty_cache_steps=None,
+trackio_bucket_id=None,
+trackio_space_id=None,
+trackio_static_space_id=None,
+train_dataloader_shuffle=True,
+train_sampling_strategy=random,
+trainable_parameters=[],
+trainable_parameters_regex=None,
+truncation_strategy=delete,
+trust_remote_plugins=False,
+tuner_backend=peft,
+tuner_type=lora,
+use_cache=False,
+use_chat_template=True,
+use_cpu=False,
+use_dora=False,
+use_flash_ckpt=False,
+use_galore=False,
+use_hf=False,
+use_liger_kernel=False,
+use_logits_to_keep=None,
+use_ray=False,
+use_rslora=False,
+use_swift_lora=False,
+val_dataset=[],
+val_dataset_shuffle=False,
+vera_d_initial=0.1,
+vera_dropout=0.0,
+vera_projection_prng_key=0,
+vera_rank=256,
+vit_gradient_checkpointing=True,
+vit_lr=None,
+warmup_ratio=0.0,
+warmup_steps=0,
+weight_decay=0.1,
+zero_hpz_partition_size=None,
+)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:14:20,028 | INFO    | modelscope_hub.download | Downloading 11 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.36file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.36file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[WARNING:swift] Loading config from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[WARNING:swift] Loading tokenizer/processor from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[INFO:swift] model_kwargs: {'device_map': 'cuda:0', 'dtype': torch.bfloat16}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 64/338 [00:00<00:00, 625.75it/s]Loading weights:  44%|████▍     | 148/338 [00:00<00:00, 736.17it/s]Loading weights:  72%|███████▏  | 244/338 [00:00<00:00, 834.80it/s]Loading weights:  97%|█████████▋| 328/338 [00:00<00:00, 830.64it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 812.29it/s]
+[INFO:swift] model_info: ModelInfo(model_type='qwen2', model_dir='/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master', torch_dtype=torch.bfloat16, max_model_len=32768, quant_method=None, quant_bits=None, rope_scaling={'rope_theta': 1000000.0, 'rope_type': 'default'}, is_moe_model=False, is_multimodal=False, config=Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.20.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+, task_type='causal_lm', num_labels=None)
+[INFO:swift] model.generation_config: GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": false,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "length_penalty": 1.0,
+  "max_new_tokens": 64,
+  "num_beams": 1,
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.1,
+  "temperature": 1.0,
+  "top_k": 50,
+  "top_p": 1.0
+}
+
+[INFO:swift] default_system: 'You are a helpful assistant.'
+[INFO:swift] max_length: 1024
+[INFO:swift] response_prefix: None
+[INFO:swift] agent_template: hermes
+[INFO:swift] Start time of running main: 2026-12-29 12:14:23.016300
+[INFO:swift] swift.__version__: 4.6.2
+[INFO:swift] Downloading the dataset from ModelScope, dataset_id: AI-ModelScope/alpaca-gpt4-data-zh
+Map (num_proc=1): 100%|██████████| 48818/48818 [00:00<?, ? examples/s]Map (num_proc=1): 51818 examples [00:00, 24714.20 examples/s]         Map (num_proc=1): 58818 examples [00:00, 45988.96 examples/s]Map (num_proc=1): 66818 examples [00:00, 54270.37 examples/s]Map (num_proc=1): 74818 examples [00:00, 57887.72 examples/s]Map (num_proc=1): 82818 examples [00:00, 60333.22 examples/s]Map (num_proc=1): 90818 examples [00:00, 61531.17 examples/s]Map (num_proc=1): 97636 examples [00:00, 60530.92 examples/s]Map (num_proc=1): 97636 examples [00:01, 41446.17 examples/s]
+Map (num_proc=1): 100%|██████████| 500/500 [00:00<?, ? examples/s]Map (num_proc=1): 1000 examples [00:02, 212.70 examples/s]        Map (num_proc=1): 1000 examples [00:02, 200.51 examples/s]
+[INFO:swift] train_dataset: Dataset({
+    features: ['messages', 'dataset', 'lengths'],
+    num_rows: 500
+})
+[INFO:swift] val_dataset: None
+[INFO:swift] [INPUT_IDS] [151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 6, 43296, 6, 115452, 102021, 109963, 27733, 99689, 11319, 151645, 198, 151644, 77091, 198, 1, 33979, 1, 54851, 46944, 100992, 52853, 27733, 99689, 3837, 51463, 100560, 71618, 5373, 115537, 5373, 112198, 100421, 1773, 113667, 51463, 101099, 67338, 112263, 115267, 33108, 37029, 101102, 100560, 71618, 3837, 73670, 113694, 100421, 3837, 99321, 103388, 100421, 3837, 100631, 99321, 99885, 100696, 100421, 1773, 151645, 198]
+[INFO:swift] [INPUT] <|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+'jump'这个词是什么类型的动词？<|im_end|>
+<|im_start|>assistant
+"Jump" 是一个不及物动词，表示跃起、跳跃、蹦跳。它可以表示身体通过弯曲膝盖和使用力量跃起，可以往上跳，往远处跳，或者往任何方向跳。<|im_end|>
+
+[INFO:swift] [LABELS_IDS] [-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 1, 33979, 1, 54851, 46944, 100992, 52853, 27733, 99689, 3837, 51463, 100560, 71618, 5373, 115537, 5373, 112198, 100421, 1773, 113667, 51463, 101099, 67338, 112263, 115267, 33108, 37029, 101102, 100560, 71618, 3837, 73670, 113694, 100421, 3837, 99321, 103388, 100421, 3837, 100631, 99321, 99885, 100696, 100421, 1773, 151645, 198]
+[INFO:swift] [LABELS] [-100 * 28]"Jump" 是一个不及物动词，表示跃起、跳跃、蹦跳。它可以表示身体通过弯曲膝盖和使用力量跃起，可以往上跳，往远处跳，或者往任何方向跳。<|im_end|>
+
+[INFO:swift] Dataset Token Length: 164.818000±92.755231, min=33.000000, max=488.000000, size=500
+[INFO:swift] The SftArguments will be saved in: /root/mingyan/out_resume/v2-20261229-121419/args.json
+[INFO:swift] model: PeftModelForCausalLM(
+  (base_model): LoraModel(
+    (model): Qwen2ForCausalLM(
+      (model): Qwen2Model(
+        (embed_tokens): Embedding(151936, 1536)
+        (layers): ModuleList(
+          (0-27): 28 x Qwen2DecoderLayer(
+            (self_attn): Qwen2Attention(
+              (q_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=1536, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (k_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=256, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=256, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (v_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=256, bias=True)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=256, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (o_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=1536, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+            )
+            (mlp): Qwen2MLP(
+              (gate_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=8960, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=8960, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (up_proj): lora.Linear(
+                (base_layer): Linear(in_features=1536, out_features=8960, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=1536, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=8960, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (down_proj): lora.Linear(
+                (base_layer): Linear(in_features=8960, out_features=1536, bias=False)
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=8960, out_features=8, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=8, out_features=1536, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+                (lora_magnitude_vector): ModuleDict()
+              )
+              (act_fn): SiLUActivation()
+            )
+            (input_layernorm): Qwen2RMSNorm((1536,), eps=1e-06)
+            (post_attention_layernorm): Qwen2RMSNorm((1536,), eps=1e-06)
+          )
+        )
+        (norm): Qwen2RMSNorm((1536,), eps=1e-06)
+        (rotary_emb): Qwen2RotaryEmbedding()
+      )
+      (lm_head): Linear(in_features=1536, out_features=151936, bias=False)
+    )
+  )
+)
+[INFO:swift] model_parameter_info: PeftModelForCausalLM: 1552.9467M Params (9.2324M Trainable [0.5945%]), 0.0001M Buffers.
+[INFO:swift] use_reentrant: True
+[INFO:swift] The logging file will be saved in: /root/mingyan/out_resume/v2-20261229-121419/logging.jsonl
+Train:   0%|          | 0/32 [00:00<?, ?it/s]                                             Train:   0%|          | 0/32 [00:00<?, ?it/s]Train:   0%|          | 0/32 [00:00<?, ?it/s]Train:   0%|          | 0/32 [00:00<?, ?it/s]
+[INFO:swift] last_model_checkpoint: None
+[INFO:swift] best_model_checkpoint: None
+[INFO:swift] images_dir: /root/mingyan/out_resume/v2-20261229-121419/images
+[INFO:swift] End time of running main: 2026-12-29 12:14:35.509679
+{'train_runtime': '0.0078', 'train_samples_per_second': '0', 'train_steps_per_second': '0', 'train_loss': '0', 'epoch': '1', 'global_step/max_steps': '32/32', 'elapsed_time': '0s', 'remaining_time': '0s', 'memory(GiB)': '3.02', 'train_speed(s/it)': '0'}
+[2026-12-29 12:14:37] ✓ 训练完成
+[2026-12-29 12:14:37] ⚙ 合并 LoRA → /root/mingyan/out_resume/merged
+run sh: `/usr/bin/python3 /usr/local/lib/python3.10/dist-packages/swift/cli/export.py --adapters /root/mingyan/out_resume/v0-20261229-121304/checkpoint-32 --merge_lora true --output_dir /root/mingyan/out_resume/merged`
+/usr/local/lib/python3.10/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO:swift] Successfully registered `/usr/local/lib/python3.10/dist-packages/swift/dataset/data/dataset_info.json`.
+[INFO:swift] Successfully loaded /root/mingyan/out_resume/v0-20261229-121304/checkpoint-32/args.json.
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:14:45,087 | INFO    | modelscope_hub.download | Downloading 10 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/10 [00:00<?, ?file/s]Downloading: 100%|██████████| 10/10 [00:00<00:00, 1014.49file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting args.lazy_tokenize: False
+[INFO:swift] args.output_dir: `/root/mingyan/out_resume/merged`
+[INFO:swift] args: ExportArguments(use_ray=False, ray_exp_name=None, device_groups=None, model='Qwen/Qwen2-1.5B-Instruct', model_type='qwen2', model_revision=None, task_type='causal_lm', torch_dtype=torch.bfloat16, attn_impl=None, experts_impl=None, new_special_tokens=[], num_labels=None, problem_type=None, rope_scaling=None, device_map=None, max_memory={}, max_model_len=None, local_repo_path=None, init_strategy=None, template='qwen', system=None, max_length=32768, truncation_strategy='delete', max_pixels=None, agent_template=None, norm_bbox=None, use_chat_template=True, padding_side='right', padding_free=False, loss_scale='default', sequence_parallel_size=1, is_binary_loss_scale=None, template_backend='swift', response_prefix=None, enable_thinking=None, preserve_thinking=None, add_non_thinking_prefix=True, disable_ignore_empty_think=False, dataset=[], val_dataset=[], cached_dataset=[], cached_val_dataset=[], split_dataset_ratio=0.0, data_seed=42, dataset_num_proc=1, load_from_cache_file=False, dataset_shuffle=True, val_dataset_shuffle=False, streaming=False, interleave_prob=None, stopping_strategy='first_exhausted', shuffle_buffer_size=1000, download_mode='reuse_dataset_if_exists', columns={}, strict=False, remove_unused_columns=True, disable_auto_column_mapping=False, model_name=None, model_author=None, custom_dataset_info=[], decision_drop_instructions=0.0, decision_subsample_options=0, decision_state_as_text=0.0, decision_shuffle_fields=False, quant_method=None, quant_bits=None, hqq_axis=None, bnb_4bit_compute_dtype=torch.bfloat16, bnb_4bit_quant_type='nf4', bnb_4bit_use_double_quant=True, bnb_4bit_quant_storage=None, entropack_target_bpp=None, entropack_linear_type=None, max_new_tokens=None, temperature=None, top_k=None, top_p=None, repetition_penalty=None, num_beams=1, stream=False, stop_words=[], logprobs=False, top_logprobs=None, structured_outputs_regex=None, tuner_backend='peft', tuner_type='lora', adapters=['/root/mingyan/out_resume/v0-20261229-121304/checkpoint-32'], external_plugins=[], custom_register_path=[], trust_remote_plugins=False, seed=42, model_kwargs={}, enable_npu_model_patch=True, load_args=True, load_data_args=False, packing=False, packing_length=None, packing_num_proc=1, packing_strategy='binpack', lazy_tokenize=False, use_hf=False, hub_token=None, ddp_timeout=18000000, ddp_backend=None, ignore_args_error=False, use_swift_lora=False, merge_lora=True, safe_serialization=True, max_shard_size='5GB', output_dir='/root/mingyan/out_resume/merged', quant_n_samples=256, quant_batch_size=1, group_size=128, to_cached_dataset=False, template_mode='train', to_ollama=False, to_mcore=False, to_hf=False, mcore_model=None, mcore_adapter=None, thread_count=None, test_convert_precision=False, test_convert_dtype=torch.float32, save_missing_weights=False, push_to_hub=False, hub_model_id=None, hub_private_repo=False, commit_message='update files', to_peft_format=False, exist_ok=False)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Start time of running main: 2026-12-29 12:14:45.118169
+[INFO:swift] swift.__version__: 4.6.2
+[INFO:swift] merge_device_map: None
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:14:45,484 | INFO    | modelscope_hub.download | Downloading 11 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.21file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  5.21file/s]
+[INFO:swift] Loading the model using model_dir: /root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[WARNING:swift] Loading config from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[WARNING:swift] Loading tokenizer/processor from '/root/mingyan/.cache/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[INFO:swift] model_kwargs: {'device_map': 'cuda:0', 'dtype': torch.bfloat16}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 52/338 [00:00<00:00, 504.59it/s]Loading weights:  36%|███▌      | 122/338 [00:00<00:00, 615.39it/s]Loading weights:  57%|█████▋    | 194/338 [00:00<00:00, 654.51it/s]Loading weights:  83%|████████▎ | 279/338 [00:00<00:00, 709.00it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 714.62it/s]
+[INFO:swift] default_system: 'You are a helpful assistant.'
+[INFO:swift] max_length: 32768
+[INFO:swift] response_prefix: None
+[INFO:swift] agent_template: hermes
+[INFO:swift] Merge LoRA...
+[INFO:swift] Saving merged weights...
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.15s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.15s/it]
+[INFO:swift] Successfully merged LoRA and saved in `/root/mingyan/out_resume/merged`.
+[INFO:swift] End time of running main: 2026-12-29 12:14:53.565476
+[2026-12-29 12:14:55] ✓ 合并完成
+[2026-12-29 12:14:55] · PACK=0，跳过打包（合并模型已在 /root/mingyan/out_resume/merged）
+[2026-12-29 12:14:55] · 未设置 MS_TOKEN，跳过上传
+[2026-12-29 12:14:55] ===== 全部完成 =====

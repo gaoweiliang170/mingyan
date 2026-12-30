@@ -1,0 +1,162 @@
+[
+ {
+  "id": "01_mingyan_service.md#0",
+  "file": "01_mingyan_service.md",
+  "text": "## 套餐与价格\n铭言服务目前分为三档套餐，功能完全一致，区别只在有效期：\n- 体验卡：9.90 元，用于先验证效果\n- 月卡：29.90 元，覆盖 30 天\n- 季卡：49.90 元，覆盖 90 天，日均成本最低\n\n价格以官网 mingwengroup.top 的铭言服务页显示为准，页面读取支付服务的实时价格。"
+ },
+ {
+  "id": "01_mingyan_service.md#1",
+  "file": "01_mingyan_service.md",
+  "text": "## 开通流程\n1. 打开官网 mingwengroup.top 的铭言服务页\n2. 选择套餐并下单\n3. 使用支付宝完成付款\n4. 付款完成后页面自动查询订单状态并返回卡密，凭卡密开通使用"
+ },
+ {
+  "id": "01_mingyan_service.md#2",
+  "file": "01_mingyan_service.md",
+  "text": "## 支付说明\n- 收款通道为支付宝电脑网站支付，费率 0.6%\n- 当前限额：单笔不超过 50 元，单日累计不超过 1000 元\n- 微信支付暂未开通"
+ },
+ {
+  "id": "01_mingyan_service.md#3",
+  "file": "01_mingyan_service.md",
+  "text": "## 卡密与售后\n- 付款后未拿到卡密：先在返回页等待页面自动轮询，超过五分钟仍无结果，提供订单号由客服核对\n- 卡密丢失：凭下单手机号或订单号核对后补发\n- 退款：卡密未使用可在 24 小时内申请退款，已激活部分不支持退款；重复扣款或系统故障无条件全额退\n- 发票：支持开具，需提供订单号、金额、抬头与税号，按实际支付金额开具"
+ },
+ {
+  "id": "01_mingyan_service.md#4",
+  "file": "01_mingyan_service.md",
+  "text": "## 联系与入口\n官网：mingwengroup.top"
+ },
+ {
+  "id": "02_deployment.md#0",
+  "file": "02_deployment.md",
+  "text": "## 部署模式\n- 私有化部署：模型与检索库全部安装到客户服务器，数据不出内网，可断网使用\n- 公有云版本：通过官网服务使用，数据仅用于本次问答，不做二次留存"
+ },
+ {
+  "id": "02_deployment.md#1",
+  "file": "02_deployment.md",
+  "text": "## 服务器配置要求\n运行 1.5B 规模模型加检索库的建议配置：\n- 显卡：单卡 24G 显存（例如 RTX 4090），这是最低门槛\n- CPU：16 核以上\n- 内存：64G 起步\n- 硬盘：500G 以上固态\n用户并发高或文档量大的，按实际负载上调显卡与内存；不需要上多卡集群，那个成本不划算。"
+ },
+ {
+  "id": "02_deployment.md#2",
+  "file": "02_deployment.md",
+  "text": "## 部署周期\n标准单机部署通常 1 到 2 个工作日，包含环境安装、模型加载、文档导入、效果验收四个环节。文档量特别大或需要与客户系统对接的会相应延长，先给排期再开工。"
+ },
+ {
+  "id": "02_deployment.md#3",
+  "file": "02_deployment.md",
+  "text": "## 系统对接\n提供标准 HTTP 接口，可被 OA、CRM、内部工具调用。常见形式为前端传问题、后端返回答案，也可做成嵌入式浮窗。"
+ },
+ {
+  "id": "02_deployment.md#4",
+  "file": "02_deployment.md",
+  "text": "## 数据安全\n- 客户文档默认只用于检索，不进入训练数据，除非客户书面授权\n- 私有化部署下数据完全留在客户服务器\n- 支持在合同中明确数据使用边界与不训练承诺"
+ },
+ {
+  "id": "02_deployment.md#5",
+  "file": "02_deployment.md",
+  "text": "## 支持文档格式\nWord、PDF、Excel、TXT、Markdown 与网页内容。扫描件需先做文字识别，可在部署时一并处理。"
+ },
+ {
+  "id": "02_deployment.md#6",
+  "file": "02_deployment.md",
+  "text": "## 文档更新\n知识存放于检索库，文档更新后重新导入即可，几分钟生效，无需重新训练模型。"
+ },
+ {
+  "id": "03_product_line.md#0",
+  "file": "03_product_line.md",
+  "text": "## 星环办公\n面向企业的协同办公产品，把沟通、事务与文档收敛到一个工作台，减少在多个工具之间切换。具体功能与报价按团队规模出方案。"
+ },
+ {
+  "id": "03_product_line.md#1",
+  "file": "03_product_line.md",
+  "text": "## 星环社交\n面向日常交流的社交产品，强调轻量与免费使用。与星环办公账号体系可打通，数据与使用场景分开。"
+ },
+ {
+  "id": "03_product_line.md#2",
+  "file": "03_product_line.md",
+  "text": "## 星环工具箱\n一组单点小工具的集合，把日常零散需求做成即开即用功能，不必为一个小功能安装整套软件。"
+ },
+ {
+  "id": "03_product_line.md#3",
+  "file": "03_product_line.md",
+  "text": "## 五金店管理系统\n面向五金零售门店的经营管理系统，核心是管货、管账、管客户：\n- 进货出货登记\n- 库存预警\n- 往来欠款\n- 客户记录\n支持联网使用，也支持本地部署，门店断网时仍可开单，联网后同步。"
+ },
+ {
+  "id": "03_product_line.md#4",
+  "file": "03_product_line.md",
+  "text": "## 铭言 MingYan\n自研大模型与智能助手服务，主力模型为 1.5B 参数规模，单张 24G 显存显卡可运行，定位企业文档问答与办公辅助。模型已发布在魔搭社区 gaoweiliang170/MingYan-1.5B。"
+ },
+ {
+  "id": "04_management_platform.md#0",
+  "file": "04_management_platform.md",
+  "text": "## 主体结构\n公司总部位于山西吕梁，在江苏扬州设有分公司。管理平台采用总部—分公司双主体结构，账号绑定所属站点（总部、扬州、天津等），各主体只能查看本主体数据。"
+ },
+ {
+  "id": "04_management_platform.md#1",
+  "file": "04_management_platform.md",
+  "text": "## 角色与权限\n按主体与角色两层控制：\n- 分公司 CEO：仅可提交经营汇报，不能查看其他分公司数据\n- 总部审核角色：可查看各分公司汇总并执行通过或退回\n- 管理员与超级管理员：账号管理、站点配置、权限分配"
+ },
+ {
+  "id": "04_management_platform.md#2",
+  "file": "04_management_platform.md",
+  "text": "## 经营汇报流程\n1. 分公司负责人填写经营汇报并保存为草稿\n2. 提交后进入待审核状态\n3. 总部审核通过或退回；退回需写明原因\n4. 分公司据原因修改后重新提交\n状态流转：草稿 → 待审核 → 已通过 / 已退回"
+ },
+ {
+  "id": "04_management_platform.md#3",
+  "file": "04_management_platform.md",
+  "text": "## 管理后台入口\n管理平台入口为 08998.online/admin，账号的站点归属在用户管理页配置。"
+ },
+ {
+  "id": "05_payment_integration.md#0",
+  "file": "05_payment_integration.md",
+  "text": "## 接入前置\n- 需先完成支付宝电脑网站支付签约，取得 APPID\n- 配置应用私钥、支付宝公钥、网关地址\n- 回调地址必须是公网可访问的正式域名，不能使用测试域名或第三方托管域名"
+ },
+ {
+  "id": "05_payment_integration.md#1",
+  "file": "05_payment_integration.md",
+  "text": "## 三个关键点\n1. 回调地址必须公网可达且与签约时登记一致\n2. 必须做签名验签，不能只信任回调参数\n3. 订单必须落库并支持主动查单，避免回调丢失导致用户付款后拿不到结果"
+ },
+ {
+  "id": "05_payment_integration.md#2",
+  "file": "05_payment_integration.md",
+  "text": "## 多应用共用商户号\n一个商户号下可挂多个应用，下单时用应用标识区分订单归属，按应用统计收入，无需为每个产品单独签约。"
+ },
+ {
+  "id": "05_payment_integration.md#3",
+  "file": "05_payment_integration.md",
+  "text": "## 回调丢失的兜底方案\n用户付款后，前端轮询订单状态，后端定时向支付平台主动查询，任一侧确认成功即发货。这样即使回调未到达也不会出现付了钱没结果的情况。"
+ },
+ {
+  "id": "05_payment_integration.md#4",
+  "file": "05_payment_integration.md",
+  "text": "## 费率与限额\n电脑网站支付费率 0.6%。限额由签约主体资质决定，未提额时通常单笔较低，提额需提交经营材料审核。"
+ },
+ {
+  "id": "06_training_and_model.md#0",
+  "file": "06_training_and_model.md",
+  "text": "## 训练成本与时间\n以 1.5B 规模做 LoRA 微调，单张 RTX 4090 24G：\n- 5000 条问答、2 轮，约 8 分钟跑完\n- 显存占用约 23G\n- 速度约 0.77 秒每步\n数据量翻十倍，时间大致翻十倍。"
+ },
+ {
+  "id": "06_training_and_model.md#1",
+  "file": "06_training_and_model.md",
+  "text": "## 训练效果的决定因素\n按重要性排序：数据质量、数据量、学习率、训练轮次。多数效果问题出在数据，不在参数。"
+ },
+ {
+  "id": "06_training_and_model.md#2",
+  "file": "06_training_and_model.md",
+  "text": "## 一个已验证的结论\n1.5B 小模型在百条级数据下，学得会行为与风格（身份设定、拒答边界、话术格式），但记不住精确参数与价格，会编造。\n因此正确架构是：行为与语气由微调负责，精确事实由检索或提示词注入负责。"
+ },
+ {
+  "id": "06_training_and_model.md#3",
+  "file": "06_training_and_model.md",
+  "text": "## 防止胡编的两层防护\n- 第一层：检索不到依据时，模型明确回答资料中没有，不做推测\n- 第二层：输出过滤，命中敏感词或格式异常转人工\n两层都要有，只靠一层总有漏网的。"
+ },
+ {
+  "id": "06_training_and_model.md#4",
+  "file": "06_training_and_model.md",
+  "text": "## 训练数据许可注意事项\n底座模型 Qwen2-1.5B-Instruct 为 Apache 2.0 许可，允许商用。但训练数据必须版权干净：不得使用来源不明的第三方生成数据用于商业交付，应使用自有内容或客户授权文本。"
+ },
+ {
+  "id": "06_training_and_model.md#5",
+  "file": "06_training_and_model.md",
+  "text": "## 面向公众服务的合规边界\n面向公众开放注册的生成式人工智能服务需按规定备案；仅向单一企业提供私有化部署、不对外开放注册的，不走该路径。界面需按《人工智能生成合成内容标识办法》标注 AI 生成。"
+ }
+]

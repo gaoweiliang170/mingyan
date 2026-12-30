@@ -1,0 +1,33 @@
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.51.3. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:60: FutureWarning: Support for PyTorch < 2.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have PyTorch 2.5.1+cu124. Please upgrade to PyTorch >= 2.6.
+  warnings.warn(
+加载 tokenizer...
+训练样本 4894 条
+加载模型（bf16）...
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.38s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.25it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.05it/s]
+trainable params: 66,060,288 || all params: 4,088,528,384 || trainable%: 1.6157
+每 epoch 612 步，共 1836 步
+显存: 7.738542079925537 GiB
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ep1 step 10/918 loss=2.5472 vram=22.3G 50s
+ep1 step 20/918 loss=1.8719 vram=24.2G 105s
+ep1 step 30/918 loss=1.7488 vram=24.2G 152s
+ep1 step 40/918 loss=1.8495 vram=24.2G 213s
+ep1 step 50/918 loss=1.6332 vram=24.2G 267s
+ep1 step 60/918 loss=1.7226 vram=24.2G 320s
+ep1 step 70/918 loss=1.5873 vram=24.2G 365s
+ep1 step 80/918 loss=1.7030 vram=24.2G 419s
+ep1 step 90/918 loss=1.5685 vram=24.2G 458s
+ep1 step 100/918 loss=1.6036 vram=24.2G 499s
+ep1 step 110/918 loss=1.6374 vram=24.2G 543s
+ep1 step 120/918 loss=1.5452 vram=24.2G 591s
+ep1 step 130/918 loss=1.6966 vram=24.2G 638s
+ep1 step 140/918 loss=1.6065 vram=24.2G 692s
+ep1 step 150/918 loss=1.7034 vram=24.2G 743s
+ep1 step 160/918 loss=1.6394 vram=24.2G 799s
+ep1 step 170/918 loss=1.6075 vram=24.2G 854s
+ep1 step 180/918 loss=1.6968 vram=24.2G 901s
+ep1 step 190/918 loss=1.7322 vram=24.2G 956s
+ep1 step 200/918 loss=1.6893 vram=24.2G 1013s
+ep1 step 210/918 loss=1.4892 vram=24.2G 1055s

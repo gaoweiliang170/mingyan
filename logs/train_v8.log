@@ -1,0 +1,157 @@
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.51.3. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+/usr/local/lib/python3.11/dist-packages/peft/import_utils.py:60: FutureWarning: Support for PyTorch < 2.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have PyTorch 2.5.1+cu124. Please upgrade to PyTorch >= 2.6.
+  warnings.warn(
+[A] 并行编码，进程数=96
+    原始样本 79320 条
+    编码完成 79320 条，耗时 16.4s
+[B] packed 已缓存 -> /hy-tmp/mingyan/cache/v8_packed_1536.npy
+[B] packed 12099 条 x 1536，约真实 token 18.6M
+    每 epoch 2419 步，共 2419 步，BS=5 GA=1
+[C] 加载模型...
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.07it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.70it/s]
+trainable params: 66,060,288 || all params: 4,088,528,384 || trainable%: 1.6157
+[OPT] CPU 优化器向量化：66.1M 参数, 24 线程
+[D] 开始训练
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ep1 step 1/2419 optstep=1 loss=7.3267 vram=24.4G cpu=14% 1018tok/s 8s
+ep1 step 2/2419 optstep=2 loss=4.3453 vram=24.4G cpu=13% 1222tok/s 13s
+ep1 step 3/2419 optstep=3 loss=3.8439 vram=24.4G cpu=13% 1310tok/s 18s
+ep1 step 4/2419 optstep=4 loss=4.5436 vram=24.4G cpu=13% 1359tok/s 23s
+ep1 step 5/2419 optstep=5 loss=5.0136 vram=24.4G cpu=13% 1389tok/s 28s
+ep1 step 6/2419 optstep=6 loss=5.4619 vram=24.4G cpu=13% 1410tok/s 33s
+ep1 step 7/2419 optstep=7 loss=4.6753 vram=24.4G cpu=13% 1426tok/s 38s
+ep1 step 8/2419 optstep=8 loss=5.3146 vram=24.4G cpu=12% 1438tok/s 43s
+ep1 step 9/2419 optstep=9 loss=6.5936 vram=24.4G cpu=12% 1447tok/s 48s
+ep1 step 10/2419 optstep=10 loss=5.1003 vram=24.4G cpu=12% 1455tok/s 53s
+ep1 step 11/2419 optstep=11 loss=5.1161 vram=24.4G cpu=13% 1461tok/s 58s
+ep1 step 12/2419 optstep=12 loss=5.2884 vram=24.4G cpu=13% 1466tok/s 63s
+ep1 step 13/2419 optstep=13 loss=5.4926 vram=24.4G cpu=12% 1471tok/s 68s
+ep1 step 14/2419 optstep=14 loss=5.5270 vram=24.4G cpu=12% 1474tok/s 73s
+ep1 step 15/2419 optstep=15 loss=6.8704 vram=24.4G cpu=12% 1477tok/s 78s
+ep1 step 16/2419 optstep=16 loss=5.4370 vram=24.4G cpu=12% 1481tok/s 83s
+ep1 step 17/2419 optstep=17 loss=5.2807 vram=24.4G cpu=12% 1483tok/s 88s
+ep1 step 18/2419 optstep=18 loss=4.4869 vram=24.4G cpu=13% 1485tok/s 93s
+ep1 step 19/2419 optstep=19 loss=5.2524 vram=24.4G cpu=12% 1487tok/s 98s
+ep1 step 20/2419 optstep=20 loss=3.9927 vram=24.4G cpu=12% 1489tok/s 103s
+ep1 step 21/2419 optstep=21 loss=4.4706 vram=24.4G cpu=12% 1491tok/s 108s
+ep1 step 22/2419 optstep=22 loss=5.0072 vram=24.4G cpu=12% 1493tok/s 113s
+ep1 step 23/2419 optstep=23 loss=6.3005 vram=24.4G cpu=12% 1494tok/s 118s
+ep1 step 24/2419 optstep=24 loss=4.3462 vram=24.4G cpu=12% 1496tok/s 123s
+ep1 step 25/2419 optstep=25 loss=5.6396 vram=24.4G cpu=12% 1497tok/s 128s
+ep1 step 26/2419 optstep=26 loss=5.0496 vram=24.4G cpu=12% 1498tok/s 133s
+ep1 step 27/2419 optstep=27 loss=6.3188 vram=24.4G cpu=12% 1499tok/s 138s
+ep1 step 28/2419 optstep=28 loss=4.8802 vram=24.4G cpu=12% 1500tok/s 143s
+ep1 step 29/2419 optstep=29 loss=4.8444 vram=24.4G cpu=12% 1501tok/s 148s
+ep1 step 30/2419 optstep=30 loss=5.3505 vram=24.4G cpu=12% 1502tok/s 153s
+ep1 step 40/2419 optstep=40 loss=4.7697 vram=24.4G cpu=12% 1508tok/s 204s
+ep1 step 60/2419 optstep=60 loss=5.1178 vram=24.4G cpu=16% 1515tok/s 304s
+ep1 step 80/2419 optstep=80 loss=5.0108 vram=24.4G cpu=13% 1518tok/s 405s
+ep1 step 100/2419 optstep=100 loss=4.6016 vram=24.4G cpu=13% 1521tok/s 505s
+ep1 step 120/2419 optstep=120 loss=5.1659 vram=24.4G cpu=13% 1522tok/s 605s
+ep1 step 140/2419 optstep=140 loss=4.9474 vram=24.4G cpu=12% 1523tok/s 706s
+ep1 step 160/2419 optstep=160 loss=5.0466 vram=24.4G cpu=12% 1524tok/s 806s
+ep1 step 180/2419 optstep=180 loss=4.8087 vram=24.4G cpu=13% 1524tok/s 907s
+ep1 step 200/2419 optstep=200 loss=4.8565 vram=24.4G cpu=15% 1524tok/s 1008s
+ep1 step 220/2419 optstep=220 loss=4.8126 vram=24.4G cpu=13% 1524tok/s 1108s
+ep1 step 240/2419 optstep=240 loss=4.7269 vram=24.4G cpu=13% 1525tok/s 1209s
+ep1 step 260/2419 optstep=260 loss=4.7878 vram=24.4G cpu=13% 1525tok/s 1309s
+ep1 step 280/2419 optstep=280 loss=4.8381 vram=24.4G cpu=13% 1525tok/s 1410s
+ep1 step 300/2419 optstep=300 loss=4.5418 vram=24.4G cpu=14% 1525tok/s 1511s
+ep1 step 320/2419 optstep=320 loss=4.7974 vram=24.4G cpu=14% 1525tok/s 1611s
+ep1 step 340/2419 optstep=340 loss=4.7303 vram=24.4G cpu=13% 1525tok/s 1712s
+ep1 step 360/2419 optstep=360 loss=4.6372 vram=24.4G cpu=12% 1526tok/s 1812s
+ep1 step 380/2419 optstep=380 loss=4.8467 vram=24.4G cpu=14% 1526tok/s 1913s
+ep1 step 400/2419 optstep=400 loss=5.0515 vram=24.4G cpu=12% 1526tok/s 2013s
+ep1 step 420/2419 optstep=420 loss=4.9495 vram=24.4G cpu=12% 1526tok/s 2114s
+ep1 step 440/2419 optstep=440 loss=4.6919 vram=24.4G cpu=12% 1526tok/s 2214s
+ep1 step 460/2419 optstep=460 loss=4.6847 vram=24.4G cpu=12% 1526tok/s 2315s
+ep1 step 480/2419 optstep=480 loss=4.6152 vram=24.4G cpu=12% 1526tok/s 2415s
+ep1 step 500/2419 optstep=500 loss=4.7551 vram=24.4G cpu=13% 1526tok/s 2516s
+ep1 step 520/2419 optstep=520 loss=4.4639 vram=24.4G cpu=14% 1527tok/s 2616s
+ep1 step 540/2419 optstep=540 loss=4.7624 vram=24.4G cpu=13% 1527tok/s 2717s
+ep1 step 560/2419 optstep=560 loss=4.6818 vram=24.4G cpu=13% 1527tok/s 2817s
+ep1 step 580/2419 optstep=580 loss=4.4779 vram=24.4G cpu=14% 1527tok/s 2917s
+ep1 step 600/2419 optstep=600 loss=4.5663 vram=24.4G cpu=13% 1527tok/s 3018s
+ep1 step 620/2419 optstep=620 loss=4.6636 vram=24.4G cpu=11% 1527tok/s 3119s
+ep1 step 640/2419 optstep=640 loss=4.5122 vram=24.4G cpu=10% 1527tok/s 3219s
+ep1 step 660/2419 optstep=660 loss=4.5896 vram=24.4G cpu=10% 1527tok/s 3320s
+ep1 step 680/2419 optstep=680 loss=4.6218 vram=24.4G cpu=9% 1527tok/s 3420s
+ep1 step 700/2419 optstep=700 loss=4.3810 vram=24.4G cpu=10% 1527tok/s 3521s
+ep1 step 720/2419 optstep=720 loss=4.5901 vram=24.4G cpu=12% 1527tok/s 3621s
+ep1 step 740/2419 optstep=740 loss=4.6075 vram=24.4G cpu=15% 1527tok/s 3722s
+ep1 step 760/2419 optstep=760 loss=4.3812 vram=24.4G cpu=14% 1527tok/s 3822s
+ep1 step 780/2419 optstep=780 loss=4.5880 vram=24.4G cpu=12% 1527tok/s 3923s
+ep1 step 800/2419 optstep=800 loss=4.4171 vram=24.4G cpu=12% 1527tok/s 4023s
+ep1 step 820/2419 optstep=820 loss=4.4689 vram=24.4G cpu=12% 1527tok/s 4124s
+ep1 step 840/2419 optstep=840 loss=4.4946 vram=24.4G cpu=11% 1527tok/s 4224s
+ep1 step 860/2419 optstep=860 loss=4.4401 vram=24.4G cpu=12% 1527tok/s 4325s
+ep1 step 880/2419 optstep=880 loss=4.4409 vram=24.4G cpu=12% 1527tok/s 4425s
+ep1 step 900/2419 optstep=900 loss=4.3981 vram=24.4G cpu=12% 1527tok/s 4526s
+ep1 step 920/2419 optstep=920 loss=4.5211 vram=24.4G cpu=12% 1527tok/s 4626s
+ep1 step 940/2419 optstep=940 loss=4.2955 vram=24.4G cpu=13% 1527tok/s 4727s
+ep1 step 960/2419 optstep=960 loss=4.3123 vram=24.4G cpu=12% 1527tok/s 4827s
+ep1 step 980/2419 optstep=980 loss=4.3160 vram=24.4G cpu=12% 1527tok/s 4928s
+ep1 step 1000/2419 optstep=1000 loss=4.1800 vram=24.4G cpu=11% 1527tok/s 5028s
+ep1 step 1020/2419 optstep=1020 loss=4.2183 vram=24.4G cpu=11% 1527tok/s 5129s
+ep1 step 1040/2419 optstep=1040 loss=4.4335 vram=24.4G cpu=11% 1527tok/s 5229s
+ep1 step 1060/2419 optstep=1060 loss=4.1329 vram=24.4G cpu=11% 1528tok/s 5329s
+ep1 step 1080/2419 optstep=1080 loss=4.0315 vram=24.4G cpu=11% 1527tok/s 5430s
+ep1 step 1100/2419 optstep=1100 loss=4.1323 vram=24.4G cpu=12% 1527tok/s 5531s
+ep1 step 1120/2419 optstep=1120 loss=4.0162 vram=24.4G cpu=13% 1527tok/s 5631s
+ep1 step 1140/2419 optstep=1140 loss=3.9840 vram=24.4G cpu=12% 1527tok/s 5732s
+ep1 step 1160/2419 optstep=1160 loss=4.1333 vram=24.4G cpu=12% 1527tok/s 5832s
+ep1 step 1180/2419 optstep=1180 loss=3.9503 vram=24.4G cpu=11% 1527tok/s 5933s
+ep1 step 1200/2419 optstep=1200 loss=4.0724 vram=24.4G cpu=11% 1527tok/s 6034s
+ep1 step 1220/2419 optstep=1220 loss=3.9389 vram=24.4G cpu=11% 1527tok/s 6134s
+ep1 step 1240/2419 optstep=1240 loss=3.9481 vram=24.4G cpu=11% 1527tok/s 6235s
+ep1 step 1260/2419 optstep=1260 loss=3.8508 vram=24.4G cpu=13% 1528tok/s 6335s
+ep1 step 1280/2419 optstep=1280 loss=4.0220 vram=24.4G cpu=12% 1528tok/s 6435s
+ep1 step 1300/2419 optstep=1300 loss=3.9160 vram=24.4G cpu=11% 1528tok/s 6536s
+ep1 step 1320/2419 optstep=1320 loss=3.7760 vram=24.4G cpu=11% 1528tok/s 6636s
+ep1 step 1340/2419 optstep=1340 loss=3.8016 vram=24.4G cpu=11% 1528tok/s 6737s
+ep1 step 1360/2419 optstep=1360 loss=3.8738 vram=24.4G cpu=11% 1528tok/s 6837s
+ep1 step 1380/2419 optstep=1380 loss=3.8726 vram=24.4G cpu=11% 1528tok/s 6938s
+ep1 step 1400/2419 optstep=1400 loss=3.6916 vram=24.4G cpu=11% 1528tok/s 7038s
+ep1 step 1420/2419 optstep=1420 loss=3.7397 vram=24.4G cpu=11% 1528tok/s 7139s
+ep1 step 1440/2419 optstep=1440 loss=3.7789 vram=24.4G cpu=12% 1528tok/s 7239s
+ep1 step 1460/2419 optstep=1460 loss=3.5268 vram=24.4G cpu=12% 1528tok/s 7340s
+ep1 step 1480/2419 optstep=1480 loss=3.4849 vram=24.4G cpu=12% 1528tok/s 7440s
+ep1 step 1500/2419 optstep=1500 loss=3.7011 vram=24.4G cpu=12% 1528tok/s 7541s
+ep1 step 1520/2419 optstep=1520 loss=3.6336 vram=24.4G cpu=12% 1528tok/s 7641s
+ep1 step 1540/2419 optstep=1540 loss=3.4909 vram=24.4G cpu=10% 1528tok/s 7742s
+ep1 step 1560/2419 optstep=1560 loss=3.5785 vram=24.4G cpu=7% 1528tok/s 7842s
+ep1 step 1580/2419 optstep=1580 loss=3.4773 vram=24.4G cpu=8% 1528tok/s 7943s
+ep1 step 1600/2419 optstep=1600 loss=3.5157 vram=24.4G cpu=8% 1528tok/s 8043s
+ep1 step 1620/2419 optstep=1620 loss=3.4080 vram=24.4G cpu=7% 1528tok/s 8144s
+ep1 step 1640/2419 optstep=1640 loss=3.4529 vram=24.4G cpu=7% 1528tok/s 8244s
+ep1 step 1660/2419 optstep=1660 loss=3.4742 vram=24.4G cpu=7% 1528tok/s 8345s
+ep1 step 1680/2419 optstep=1680 loss=3.3080 vram=24.4G cpu=8% 1528tok/s 8445s
+ep1 step 1700/2419 optstep=1700 loss=3.3743 vram=24.4G cpu=8% 1528tok/s 8546s
+ep1 step 1720/2419 optstep=1720 loss=3.3203 vram=24.4G cpu=7% 1528tok/s 8646s
+ep1 step 1740/2419 optstep=1740 loss=3.3125 vram=24.4G cpu=7% 1528tok/s 8747s
+ep1 step 1760/2419 optstep=1760 loss=3.3074 vram=24.4G cpu=8% 1528tok/s 8847s
+ep1 step 1780/2419 optstep=1780 loss=3.2942 vram=24.4G cpu=10% 1528tok/s 8948s
+ep1 step 1800/2419 optstep=1800 loss=3.2321 vram=24.4G cpu=8% 1528tok/s 9048s
+ep1 step 1820/2419 optstep=1820 loss=3.2379 vram=24.4G cpu=7% 1528tok/s 9148s
+ep1 step 1840/2419 optstep=1840 loss=3.2505 vram=24.4G cpu=7% 1528tok/s 9249s
+ep1 step 1860/2419 optstep=1860 loss=3.3090 vram=24.4G cpu=8% 1528tok/s 9349s
+ep1 step 1880/2419 optstep=1880 loss=3.1705 vram=24.4G cpu=7% 1528tok/s 9450s
+ep1 step 1900/2419 optstep=1900 loss=3.2296 vram=24.4G cpu=8% 1528tok/s 9550s
+ep1 step 1920/2419 optstep=1920 loss=3.2279 vram=24.4G cpu=7% 1528tok/s 9651s
+ep1 step 1940/2419 optstep=1940 loss=3.1787 vram=24.4G cpu=7% 1528tok/s 9751s
+ep1 step 1960/2419 optstep=1960 loss=3.1855 vram=24.4G cpu=7% 1528tok/s 9852s
+ep1 step 1980/2419 optstep=1980 loss=3.0979 vram=24.4G cpu=7% 1528tok/s 9952s
+ep1 step 2000/2419 optstep=2000 loss=3.1388 vram=24.4G cpu=7% 1528tok/s 10052s
+ep1 step 2020/2419 optstep=2020 loss=3.1378 vram=24.4G cpu=8% 1528tok/s 10153s
+ep1 step 2040/2419 optstep=2040 loss=3.0822 vram=24.4G cpu=7% 1528tok/s 10253s
+ep1 step 2060/2419 optstep=2060 loss=3.1010 vram=24.4G cpu=7% 1528tok/s 10354s
+ep1 step 2080/2419 optstep=2080 loss=3.1032 vram=24.4G cpu=7% 1528tok/s 10454s
+ep1 step 2100/2419 optstep=2100 loss=3.1030 vram=24.4G cpu=7% 1528tok/s 10554s
+ep1 step 2120/2419 optstep=2120 loss=3.0101 vram=24.4G cpu=7% 1528tok/s 10655s
+ep1 step 2140/2419 optstep=2140 loss=3.0172 vram=24.4G cpu=7% 1528tok/s 10755s
+ep1 step 2160/2419 optstep=2160 loss=3.0320 vram=24.4G cpu=7% 1528tok/s 10856s
+ep1 step 2180/2419 optstep=2180 loss=3.0729 vram=24.4G cpu=7% 1528tok/s 10956s
+ep1 step 2200/2419 optstep=2200 loss=3.0587 vram=24.4G cpu=7% 1528tok/s 11056s
+ep1 step 2220/2419 optstep=2220 loss=2.9750 vram=24.4G cpu=7% 1528tok/s 11157s
+ep1 step 2240/2419 optstep=2240 loss=3.0659 vram=24.4G cpu=7% 1528tok/s 11257s

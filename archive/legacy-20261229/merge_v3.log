@@ -1,0 +1,38 @@
+run sh: `/usr/bin/python3 /usr/local/lib/python3.10/dist-packages/swift/cli/export.py --model Qwen/Qwen2-1.5B-Instruct --adapters /root/mingyan/out_v3/v0-20261229-122002/checkpoint-156 --merge_lora true --output_dir /root/mingyan/out_v3/merged`
+/usr/local/lib/python3.10/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO:swift] Successfully registered `/usr/local/lib/python3.10/dist-packages/swift/dataset/data/dataset_info.json`.
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:27:07,095 | INFO    | modelscope_hub.download | Downloading 10 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/10 [00:00<?, ?file/s]Downloading: 100%|██████████| 10/10 [00:00<00:00, 1120.66file/s]
+[INFO:swift] Loading the model using model_dir: /root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting torch_dtype: torch.bfloat16
+[INFO:swift] Setting args.lazy_tokenize: False
+[INFO:swift] args.output_dir: `/root/mingyan/out_v3/merged`
+[INFO:swift] args: ExportArguments(use_ray=False, ray_exp_name=None, device_groups=None, model='Qwen/Qwen2-1.5B-Instruct', model_type='qwen2', model_revision=None, task_type='causal_lm', torch_dtype=torch.bfloat16, attn_impl=None, experts_impl=None, new_special_tokens=[], num_labels=None, problem_type=None, rope_scaling=None, device_map=None, max_memory={}, max_model_len=None, local_repo_path=None, init_strategy=None, template='qwen', system=None, max_length=32768, truncation_strategy='delete', max_pixels=None, agent_template=None, norm_bbox=None, use_chat_template=True, padding_side='right', padding_free=False, loss_scale='default', sequence_parallel_size=1, is_binary_loss_scale=None, template_backend='swift', response_prefix=None, enable_thinking=None, preserve_thinking=None, add_non_thinking_prefix=True, disable_ignore_empty_think=False, dataset=[], val_dataset=[], cached_dataset=[], cached_val_dataset=[], split_dataset_ratio=0.0, data_seed=42, dataset_num_proc=1, load_from_cache_file=False, dataset_shuffle=True, val_dataset_shuffle=False, streaming=False, interleave_prob=None, stopping_strategy='first_exhausted', shuffle_buffer_size=1000, download_mode='reuse_dataset_if_exists', columns={}, strict=False, remove_unused_columns=True, disable_auto_column_mapping=False, model_name=None, model_author=None, custom_dataset_info=[], decision_drop_instructions=0.0, decision_subsample_options=0, decision_state_as_text=0.0, decision_shuffle_fields=False, quant_method=None, quant_bits=None, hqq_axis=None, bnb_4bit_compute_dtype=torch.bfloat16, bnb_4bit_quant_type='nf4', bnb_4bit_use_double_quant=True, bnb_4bit_quant_storage=None, entropack_target_bpp=None, entropack_linear_type=None, max_new_tokens=None, temperature=None, top_k=None, top_p=None, repetition_penalty=None, num_beams=1, stream=False, stop_words=[], logprobs=False, top_logprobs=None, structured_outputs_regex=None, tuner_backend='peft', tuner_type='lora', adapters=['/root/mingyan/out_v3/v0-20261229-122002/checkpoint-156'], external_plugins=[], custom_register_path=[], trust_remote_plugins=False, seed=42, model_kwargs={}, enable_npu_model_patch=True, load_args=True, load_data_args=False, packing=False, packing_length=None, packing_num_proc=1, packing_strategy='binpack', lazy_tokenize=False, use_hf=False, hub_token=None, ddp_timeout=18000000, ddp_backend=None, ignore_args_error=False, use_swift_lora=False, merge_lora=True, safe_serialization=True, max_shard_size='5GB', output_dir='/root/mingyan/out_v3/merged', quant_n_samples=256, quant_batch_size=1, group_size=128, to_cached_dataset=False, template_mode='train', to_ollama=False, to_mcore=False, to_hf=False, mcore_model=None, mcore_adapter=None, thread_count=None, test_convert_precision=False, test_convert_dtype=torch.float32, save_missing_weights=False, push_to_hub=False, hub_model_id=None, hub_private_repo=False, commit_message='update files', to_peft_format=False, exist_ok=False)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Start time of running main: 2026-12-29 12:27:07.123089
+[INFO:swift] swift.__version__: 4.6.2
+[INFO:swift] merge_device_map: None
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: Qwen/Qwen2-1.5B-Instruct
+2026-12-29 12:27:07,539 | INFO    | modelscope_hub.download | Downloading 11 files from Qwen/Qwen2-1.5B-Instruct@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  4.70file/s]Downloading: 100%|██████████| 11/11 [00:02<00:00,  4.70file/s]
+[INFO:swift] Loading the model using model_dir: /root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master
+[WARNING:swift] Loading model from '/root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. This will execute custom Python code shipped in the model repository (e.g. configuration_*.py, modeling_*.py, tokenization_*.py). Only proceed if you trust the source of this model.
+[WARNING:swift] Loading config from '/root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[WARNING:swift] Loading tokenizer/processor from '/root/.cache/modelscope/models/Qwen--Qwen2-1.5B-Instruct/snapshots/master' with trust_remote_code=True. Custom Python code from the model repository will be executed. Only use models from sources you trust.
+[INFO:swift] model_kwargs: {'device_map': 'cuda:0', 'dtype': torch.bfloat16}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 40/338 [00:00<00:00, 394.19it/s]Loading weights:  33%|███▎      | 111/338 [00:00<00:00, 562.39it/s]Loading weights:  58%|█████▊    | 196/338 [00:00<00:00, 690.74it/s]Loading weights:  83%|████████▎ | 281/338 [00:00<00:00, 747.45it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 710.06it/s]
+[INFO:swift] default_system: 'You are a helpful assistant.'
+[INFO:swift] max_length: 32768
+[INFO:swift] response_prefix: None
+[INFO:swift] agent_template: hermes
+[INFO:swift] Merge LoRA...
+[INFO:swift] Saving merged weights...
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:28<00:00, 28.36s/it]Writing model shards: 100%|██████████| 1/1 [00:28<00:00, 28.36s/it]
+[INFO:swift] Successfully merged LoRA and saved in `/root/mingyan/out_v3/merged`.
+[INFO:swift] End time of running main: 2026-12-29 12:27:40.360333

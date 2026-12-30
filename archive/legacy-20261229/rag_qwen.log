@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 5645.52it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   5%|▌         | 17/338 [00:00<00:01, 168.65it/s]Loading weights:  25%|██▌       | 86/338 [00:00<00:00, 447.40it/s]Loading weights:  47%|████▋     | 159/338 [00:00<00:00, 561.35it/s]Loading weights:  72%|███████▏  | 244/338 [00:00<00:00, 661.10it/s]Loading weights:  97%|█████████▋| 327/338 [00:00<00:00, 709.33it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 641.61it/s]
+模型与索引就绪，chunks= 32

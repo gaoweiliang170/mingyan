@@ -1,0 +1,11 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple
+Collecting peft
+  Downloading https://mirrors.aliyun.com/pypi/packages/60/f2/107e752b64f5636ff92aed4010bad2448d9dd15d9fcf6c1c01b1075dfd76/peft-0.22.0-py3-none-any.whl (886 kB)
+Collecting accelerate
+  Downloading https://mirrors.aliyun.com/pypi/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl (389 kB)
+Installing collected packages: peft, accelerate
+Successfully installed accelerate-1.16.0 peft-0.22.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: python3.11 -m pip install --upgrade pip

@@ -1,0 +1,8 @@
+firefly-train-1.1M.jsonl: 100%|█████████▉| 1.17G/1.17G [01:01<00:00, 23.0MB/s][A
+                                                                              [ADownloading: 100%|██████████| 1/1 [01:02<00:00, 62.81s/file]Downloading: 100%|██████████| 1/1 [01:02<00:00, 62.81s/file]
+Snapshot ready at /hy-tmp/data/firefly
+total 1143672
+drwxr-xr-x 2 root root         46 Dec 30 11:11 .
+drwxr-xr-x 3 root root         29 Dec 30 11:10 ..
+-rw-r--r-- 1 root root 1171119212 Dec 30 11:11 firefly-train-1.1M.jsonl
+DATA_DONE

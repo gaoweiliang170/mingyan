@@ -1,0 +1,20 @@
+=== 1. 安装 modelscope ===
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: python3.11 -m pip install --upgrade pip
+modelscope 1.40.3
+=== 2. 下载 4B 底座 ===
+model-00002-of-00003.safetensors: 100%|█████████▉| 3.99G/3.99G [05:03<00:00, 11.0MB/s][A[A[A
+
+
+                                                                                      [A[A[ADownloading: 100%|██████████| 14/14 [05:05<00:00, 59.82s/file]Downloading: 100%|██████████| 14/14 [05:05<00:00, 21.79s/file]
+Snapshot ready at /hy-tmp/mingyan/models/qwen3-4b
+7.6G	/hy-tmp/mingyan/models/qwen3-4b
+=== 3. 从私有仓库拉 v5 适配器 ===
+adapter_model.safetensors:  99%|█████████▉| 262M/264M [00:26<00:00, 7.86MB/s][A
+adapter_model.safetensors: 100%|█████████▉| 263M/264M [00:26<00:00, 8.44MB/s][A
+adapter_model.safetensors: 100%|█████████▉| 264M/264M [00:27<00:00, 7.44MB/s][A
+                                                                             [ADownloading: 100%|██████████| 3/3 [00:29<00:00, 12.77s/file]Downloading: 100%|██████████| 3/3 [00:29<00:00,  9.75s/file]
+Snapshot ready at /hy-tmp/mingyan/adapters/v5-lora-ms
+253M	/hy-tmp/mingyan/adapters/v5-lora-ms
+NEW_DL_DONE

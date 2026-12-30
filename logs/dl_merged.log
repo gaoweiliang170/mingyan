@@ -1,0 +1,18 @@
+model-00001-of-00002.safetensors: 100%|█████████▉| 4.99G/4.99G [04:54<00:00, 20.5MB/s][A
+model-00001-of-00002.safetensors: 100%|█████████▉| 4.99G/4.99G [04:54<00:00, 20.4MB/s][A
+                                                                                      [ADownloading: 100%|██████████| 9/9 [04:57<00:00, 72.87s/file]Downloading: 100%|██████████| 9/9 [04:57<00:00, 33.02s/file]
+Snapshot ready at /hy-tmp/mingyan/out_mingyan_v5/merged
+7.6G	/hy-tmp/mingyan/out_mingyan_v5/merged
+total 7867668
+drwxr-xr-x 2 root root       4096 Dec 30 11:06 .
+drwxr-xr-x 3 root root         28 Dec 29 22:23 ..
+-rw-r--r-- 1 root root      21168 Dec 30 11:01 args.json
+-rw-r--r-- 1 root root       2630 Dec 30 11:01 chat_template.jinja
+-rw-r--r-- 1 root root       1596 Dec 30 11:01 config.json
+-rw-r--r-- 1 root root        213 Dec 30 11:01 generation_config.json
+-rw-r--r-- 1 root root 4990818672 Dec 30 11:06 model-00001-of-00002.safetensors
+-rw-r--r-- 1 root root 3054163328 Dec 30 11:05 model-00002-of-00002.safetensors
+-rw-r--r-- 1 root root      32855 Dec 30 11:01 model.safetensors.index.json
+-rw-r--r-- 1 root root        694 Dec 30 11:01 tokenizer_config.json
+-rw-r--r-- 1 root root   11422650 Dec 30 11:01 tokenizer.json
+MERGED_DL_DONE
