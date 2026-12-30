@@ -155,3 +155,14 @@ ep1 step 2180/2419 optstep=2180 loss=3.0729 vram=24.4G cpu=7% 1528tok/s 10956s
 ep1 step 2200/2419 optstep=2200 loss=3.0587 vram=24.4G cpu=7% 1528tok/s 11056s
 ep1 step 2220/2419 optstep=2220 loss=2.9750 vram=24.4G cpu=7% 1528tok/s 11157s
 ep1 step 2240/2419 optstep=2240 loss=3.0659 vram=24.4G cpu=7% 1528tok/s 11257s
+ep1 step 2260/2419 optstep=2260 loss=2.9944 vram=24.4G cpu=7% 1528tok/s 11358s
+ep1 step 2280/2419 optstep=2280 loss=2.8800 vram=24.4G cpu=7% 1528tok/s 11459s
+ep1 step 2300/2419 optstep=2300 loss=3.0013 vram=24.4G cpu=7% 1528tok/s 11559s
+ep1 step 2320/2419 optstep=2320 loss=2.9604 vram=24.4G cpu=7% 1528tok/s 11660s
+ep1 step 2340/2419 optstep=2340 loss=2.9829 vram=24.4G cpu=7% 1528tok/s 11760s
+ep1 step 2360/2419 optstep=2360 loss=2.9208 vram=24.4G cpu=7% 1528tok/s 11861s
+ep1 step 2380/2419 optstep=2380 loss=2.9406 vram=24.4G cpu=6% 1528tok/s 11961s
+ep1 step 2400/2419 optstep=2400 loss=2.9362 vram=24.4G cpu=7% 1528tok/s 12062s
+[D] 训练完成，总耗时 3.38h
+已保存: /hy-tmp/mingyan/out_mingyan_v8
+全流程 3.38h

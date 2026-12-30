@@ -1,0 +1,7 @@
+[17:36:13] 守护启动，等待 out_mingyan_v8 产出
+[17:57:58] 文件稳定 264308896 字节，开始上传
+HTTP=201 20.705325s 12765261B/s
+[17:58:19] OK v8 adapter
+fatal: unable to access 'https://github.com/gaoweiliang170/mingyan.git/': GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+[17:59:50] 仓库已更新
+[17:59:50] V8_ALL_DONE

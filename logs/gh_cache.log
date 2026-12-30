@@ -1,0 +1,14 @@
+[17:44:42] cache 上传启动
+[17:44:42] START cache-v7_packed_1024.npy (167047296)
+HTTP=201 13.610567s 12273353B/s
+[17:44:55] OK cache-v7_packed_1024.npy
+[17:44:55] START cache-v7_packed_1536.npy (160911488)
+HTTP=201 23.461379s 6858569B/s
+[17:45:19] OK cache-v7_packed_1536.npy
+[17:45:19] START cache-v7_packed.npy (156426368)
+HTTP=201 15.218246s 10278869B/s
+[17:45:34] OK cache-v7_packed.npy
+[17:45:34] START cache-v8_packed_1536.npy (74336384)
+HTTP=201 7.233583s 10276564B/s
+[17:45:42] OK cache-v8_packed_1536.npy
+[17:45:42] CACHE_DONE
