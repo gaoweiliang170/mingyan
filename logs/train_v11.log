@@ -1,0 +1,129 @@
+[2026-12-31 16:37:17] ======================================================================
+[2026-12-31 16:37:17] 铭言 v10 双卡训练启动 WORLD=2 本进程 rank=0 cuda:0
+[2026-12-31 16:37:17] MODEL=F:\mingyan\Qwen3-4B-Instruct-2507 OUT=F:\mingyan\out_mingyan_v11
+[2026-12-31 16:37:17] 每卡BS=2 全局BS=4 GA=2 LR=5e-05 MAXLEN=1536 EPOCHS=1 TIME_BUDGET_H=9.0 MAX_STEPS=0
+[2026-12-31 16:37:17] [B] packed 5041 x 1536；本卡每 epoch 1260 步，计划 1260 步
+[2026-12-31 16:37:17] [C] 加载模型...
+[2026-12-31 16:37:28] [I] 热启动载入适配器 F:\mingyan\out_mingyan_v10\final keys=504 unexpected=399
+[2026-12-31 16:37:28] [OPT] CPU 向量化 AdamW：66.06M 参数
+[2026-12-31 16:37:28] [D] 开始训练
+[2026-12-31 16:38:32] ep1 step 1/1260 opt=0 loss=3.6833 scale=256 skip=0 vram=13.6G 97tok/s el=1.1min eta=22.16h
+[2026-12-31 16:38:49] ep1 step 2/1260 opt=1 loss=7.4153 scale=256 skip=0 vram=13.9G 152tok/s el=1.3min eta=14.10h
+[2026-12-31 16:39:03] ep1 step 3/1260 opt=1 loss=4.0761 scale=256 skip=0 vram=13.9G 194tok/s el=1.6min eta=11.04h
+[2026-12-31 16:39:21] ep1 step 4/1260 opt=2 loss=3.5995 scale=256 skip=0 vram=13.9G 219tok/s el=1.9min eta=9.79h
+[2026-12-31 16:39:35] ep1 step 5/1260 opt=2 loss=3.6820 scale=256 skip=0 vram=13.9G 243tok/s el=2.1min eta=8.81h
+[2026-12-31 16:39:52] ep1 step 6/1260 opt=3 loss=4.1097 scale=256 skip=0 vram=13.9G 256tok/s el=2.4min eta=8.35h
+[2026-12-31 16:40:06] ep1 step 7/1260 opt=3 loss=4.1065 scale=256 skip=0 vram=13.9G 272tok/s el=2.6min eta=7.86h
+[2026-12-31 16:40:24] ep1 step 8/1260 opt=4 loss=4.0374 scale=256 skip=0 vram=13.9G 280tok/s el=2.9min eta=7.62h
+[2026-12-31 16:40:38] ep1 step 9/1260 opt=4 loss=3.9825 scale=256 skip=0 vram=13.9G 292tok/s el=3.2min eta=7.31h
+[2026-12-31 16:40:55] ep1 step 10/1260 opt=5 loss=3.7407 scale=256 skip=0 vram=13.9G 297tok/s el=3.4min eta=7.18h
+[2026-12-31 16:43:32] ep1 step 20/1260 opt=10 loss=4.0563 scale=256 skip=0 vram=13.9G 337tok/s el=6.1min eta=6.27h
+[2026-12-31 16:48:48] ep1 step 40/1260 opt=20 loss=3.9521 scale=256 skip=0 vram=13.9G 362tok/s el=11.3min eta=5.76h
+[2026-12-31 16:54:02] ep1 step 60/1260 opt=30 loss=3.8611 scale=256 skip=0 vram=13.9G 371tok/s el=16.6min eta=5.52h
+[2026-12-31 16:59:16] ep1 step 80/1260 opt=40 loss=3.8121 scale=256 skip=0 vram=13.9G 376tok/s el=21.8min eta=5.36h
+[2026-12-31 17:04:31] ep1 step 100/1260 opt=50 loss=3.9012 scale=512 skip=0 vram=13.9G 379tok/s el=27.1min eta=5.23h
+[2026-12-31 17:09:47] ep1 step 120/1260 opt=60 loss=3.8996 scale=512 skip=0 vram=13.9G 380tok/s el=32.3min eta=5.11h
+[2026-12-31 17:15:01] ep1 step 140/1260 opt=70 loss=3.8010 scale=512 skip=0 vram=13.9G 382tok/s el=37.5min eta=5.01h
+[2026-12-31 17:20:16] ep1 step 160/1260 opt=80 loss=3.9926 scale=512 skip=0 vram=13.9G 383tok/s el=42.8min eta=4.90h
+[2026-12-31 17:25:30] ep1 step 180/1260 opt=90 loss=4.1767 scale=512 skip=0 vram=13.9G 384tok/s el=48.0min eta=4.80h
+[2026-12-31 17:30:45] ep1 step 200/1260 opt=100 loss=3.8249 scale=1024 skip=0 vram=13.9G 384tok/s el=53.3min eta=4.71h
+[2026-12-31 17:35:59] ep1 step 220/1260 opt=110 loss=4.0342 scale=1024 skip=0 vram=13.9G 385tok/s el=58.5min eta=4.61h
+[2026-12-31 17:41:14] ep1 step 240/1260 opt=120 loss=4.0717 scale=1024 skip=0 vram=13.9G 385tok/s el=63.8min eta=4.52h
+[2026-12-31 17:46:30] ep1 step 260/1260 opt=130 loss=3.9318 scale=1024 skip=0 vram=13.9G 386tok/s el=69.0min eta=4.42h
+[2026-12-31 17:51:44] ep1 step 280/1260 opt=140 loss=3.8276 scale=1024 skip=0 vram=13.9G 386tok/s el=74.3min eta=4.33h
+[2026-12-31 17:56:59] ep1 step 300/1260 opt=150 loss=3.9297 scale=2048 skip=0 vram=13.9G 386tok/s el=79.5min eta=4.24h
+[2026-12-31 18:02:13] ep1 step 320/1260 opt=160 loss=3.9843 scale=2048 skip=0 vram=13.9G 387tok/s el=84.8min eta=4.15h
+[2026-12-31 18:07:28] ep1 step 340/1260 opt=170 loss=4.0837 scale=2048 skip=0 vram=13.9G 387tok/s el=90.0min eta=4.06h
+[2026-12-31 18:20:52] ======================================================================
+[2026-12-31 18:20:52] 铭言 v10 双卡训练启动 WORLD=2 本进程 rank=0 cuda:0
+[2026-12-31 18:20:52] MODEL=F:\mingyan\Qwen3-4B-Instruct-2507 OUT=F:\mingyan\out_mingyan_v11
+[2026-12-31 18:20:52] 每卡BS=2 全局BS=4 GA=2 LR=5e-05 MAXLEN=1536 EPOCHS=1 TIME_BUDGET_H=9.0 MAX_STEPS=0
+[2026-12-31 18:20:52] [B] packed 5041 x 1536；本卡每 epoch 1260 步，计划 1260 步
+[2026-12-31 18:20:52] [C] 加载模型...
+[2026-12-31 18:21:02] [I] 热启动载入适配器 F:\mingyan\out_mingyan_v10\final keys=504 unexpected=399
+[2026-12-31 18:21:03] [OPT] CPU 向量化 AdamW：66.06M 参数
+[2026-12-31 18:21:03] [D] 开始训练
+[2026-12-31 18:22:07] ep1 step 1/1260 opt=0 loss=3.6833 scale=256 skip=0 vram=13.6G 95tok/s el=1.1min eta=22.52h
+[2026-12-31 18:22:24] ep1 step 2/1260 opt=1 loss=7.4153 scale=256 skip=0 vram=13.9G 150tok/s el=1.4min eta=14.27h
+[2026-12-31 18:22:38] ep1 step 3/1260 opt=1 loss=4.0762 scale=256 skip=0 vram=13.9G 192tok/s el=1.6min eta=11.15h
+[2026-12-31 18:22:56] ep1 step 4/1260 opt=2 loss=3.5993 scale=256 skip=0 vram=13.9G 217tok/s el=1.9min eta=9.86h
+[2026-12-31 18:23:10] ep1 step 5/1260 opt=2 loss=3.6821 scale=256 skip=0 vram=13.9G 241tok/s el=2.1min eta=8.87h
+[2026-12-31 18:23:27] ep1 step 6/1260 opt=3 loss=4.1099 scale=256 skip=0 vram=13.9G 255tok/s el=2.4min eta=8.39h
+[2026-12-31 18:23:41] ep1 step 7/1260 opt=3 loss=4.1070 scale=256 skip=0 vram=13.9G 271tok/s el=2.6min eta=7.89h
+[2026-12-31 18:23:59] ep1 step 8/1260 opt=4 loss=4.0372 scale=256 skip=0 vram=13.9G 279tok/s el=2.9min eta=7.65h
+[2026-12-31 18:24:13] ep1 step 9/1260 opt=4 loss=3.9831 scale=256 skip=0 vram=13.9G 291tok/s el=3.2min eta=7.34h
+[2026-12-31 18:24:30] ep1 step 10/1260 opt=5 loss=3.7404 scale=256 skip=0 vram=13.9G 296tok/s el=3.5min eta=7.20h
+[2026-12-31 18:27:07] ep1 step 20/1260 opt=10 loss=4.0566 scale=256 skip=0 vram=13.9G 337tok/s el=6.1min eta=6.27h
+[2026-12-31 18:32:21] ep1 step 40/1260 opt=20 loss=3.9517 scale=256 skip=0 vram=13.9G 362tok/s el=11.3min eta=5.75h
+[2026-12-31 18:37:36] ep1 step 60/1260 opt=30 loss=3.8613 scale=256 skip=0 vram=13.9G 371tok/s el=16.6min eta=5.52h
+[2026-12-31 18:42:51] ep1 step 80/1260 opt=40 loss=3.8121 scale=256 skip=0 vram=13.9G 376tok/s el=21.8min eta=5.36h
+[2026-12-31 18:48:04] ep1 step 100/1260 opt=50 loss=3.9012 scale=512 skip=0 vram=13.9G 379tok/s el=27.0min eta=5.23h
+[2026-12-31 18:53:19] ep1 step 120/1260 opt=60 loss=3.8996 scale=512 skip=0 vram=13.9G 381tok/s el=32.3min eta=5.11h
+[2026-12-31 18:58:32] ep1 step 140/1260 opt=70 loss=3.8010 scale=512 skip=0 vram=13.9G 382tok/s el=37.5min eta=5.00h
+[2026-12-31 19:01:11] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-150
+[2026-12-31 19:03:48] ep1 step 160/1260 opt=80 loss=3.9927 scale=512 skip=0 vram=13.9G 383tok/s el=42.8min eta=4.90h
+[2026-12-31 19:09:02] ep1 step 180/1260 opt=90 loss=4.1769 scale=512 skip=0 vram=13.9G 384tok/s el=48.0min eta=4.80h
+[2026-12-31 19:14:17] ep1 step 200/1260 opt=100 loss=3.8249 scale=1024 skip=0 vram=13.9G 385tok/s el=53.2min eta=4.70h
+[2026-12-31 19:19:31] ep1 step 220/1260 opt=110 loss=4.0339 scale=1024 skip=0 vram=13.9G 385tok/s el=58.5min eta=4.61h
+[2026-12-31 19:24:45] ep1 step 240/1260 opt=120 loss=4.0716 scale=1024 skip=0 vram=13.9G 386tok/s el=63.7min eta=4.51h
+[2026-12-31 19:30:00] ep1 step 260/1260 opt=130 loss=3.9319 scale=1024 skip=0 vram=13.9G 386tok/s el=69.0min eta=4.42h
+[2026-12-31 19:35:14] ep1 step 280/1260 opt=140 loss=3.8276 scale=1024 skip=0 vram=13.9G 386tok/s el=74.2min eta=4.33h
+[2026-12-31 19:40:29] ep1 step 300/1260 opt=150 loss=3.9297 scale=2048 skip=0 vram=13.9G 387tok/s el=79.4min eta=4.24h
+[2026-12-31 19:40:29] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-300
+[2026-12-31 19:45:44] ep1 step 320/1260 opt=160 loss=3.9842 scale=2048 skip=0 vram=13.9G 387tok/s el=84.7min eta=4.15h
+[2026-12-31 19:50:58] ep1 step 340/1260 opt=170 loss=4.0838 scale=2048 skip=0 vram=13.9G 387tok/s el=89.9min eta=4.06h
+[2026-12-31 19:56:13] ep1 step 360/1260 opt=180 loss=3.9389 scale=2048 skip=0 vram=13.9G 387tok/s el=95.2min eta=3.97h
+[2026-12-31 20:01:28] ep1 step 380/1260 opt=190 loss=3.9814 scale=2048 skip=0 vram=13.9G 387tok/s el=100.4min eta=3.88h
+[2026-12-31 20:06:43] ep1 step 400/1260 opt=200 loss=3.9235 scale=4096 skip=0 vram=13.9G 388tok/s el=105.7min eta=3.79h
+[2026-12-31 20:11:58] ep1 step 420/1260 opt=210 loss=3.9271 scale=4096 skip=0 vram=13.9G 388tok/s el=110.9min eta=3.70h
+[2026-12-31 20:17:12] ep1 step 440/1260 opt=220 loss=3.7998 scale=4096 skip=0 vram=13.9G 388tok/s el=116.2min eta=3.61h
+[2026-12-31 20:19:50] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-450
+[2026-12-31 20:22:27] ep1 step 460/1260 opt=230 loss=3.9673 scale=4096 skip=0 vram=13.9G 388tok/s el=121.4min eta=3.52h
+[2026-12-31 20:27:41] ep1 step 480/1260 opt=240 loss=3.9085 scale=4096 skip=0 vram=13.9G 388tok/s el=126.6min eta=3.43h
+[2026-12-31 20:32:55] ep1 step 500/1260 opt=250 loss=3.8028 scale=8192 skip=0 vram=13.9G 388tok/s el=131.9min eta=3.34h
+[2026-12-31 20:38:09] ep1 step 520/1260 opt=260 loss=3.7668 scale=8192 skip=0 vram=13.9G 388tok/s el=137.1min eta=3.25h
+[2026-12-31 20:43:23] ep1 step 540/1260 opt=270 loss=3.8875 scale=8192 skip=0 vram=13.9G 388tok/s el=142.3min eta=3.16h
+[2026-12-31 20:48:37] ep1 step 560/1260 opt=280 loss=3.8457 scale=8192 skip=0 vram=13.9G 389tok/s el=147.6min eta=3.07h
+[2026-12-31 20:53:51] ep1 step 580/1260 opt=290 loss=3.8689 scale=8192 skip=0 vram=13.9G 389tok/s el=152.8min eta=2.99h
+[2026-12-31 20:59:06] ep1 step 600/1260 opt=300 loss=3.8154 scale=8192 skip=0 vram=13.9G 389tok/s el=158.1min eta=2.90h
+[2026-12-31 20:59:07] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-600
+[2026-12-31 21:04:20] ep1 step 620/1260 opt=310 loss=3.8422 scale=8192 skip=0 vram=13.9G 389tok/s el=163.3min eta=2.81h
+[2026-12-31 21:09:34] ep1 step 640/1260 opt=320 loss=4.0170 scale=8192 skip=0 vram=13.9G 389tok/s el=168.5min eta=2.72h
+[2026-12-31 21:14:48] ep1 step 660/1260 opt=330 loss=3.8416 scale=8192 skip=0 vram=13.9G 389tok/s el=173.8min eta=2.63h
+[2026-12-31 21:20:02] ep1 step 680/1260 opt=340 loss=3.8544 scale=8192 skip=0 vram=13.9G 389tok/s el=179.0min eta=2.54h
+[2026-12-31 21:25:16] ep1 step 700/1260 opt=350 loss=4.0449 scale=8192 skip=0 vram=13.9G 389tok/s el=184.2min eta=2.46h
+[2026-12-31 21:30:30] ep1 step 720/1260 opt=360 loss=3.9314 scale=8192 skip=0 vram=13.9G 389tok/s el=189.5min eta=2.37h
+[2026-12-31 21:35:44] ep1 step 740/1260 opt=370 loss=3.9923 scale=8192 skip=0 vram=13.9G 389tok/s el=194.7min eta=2.28h
+[2026-12-31 21:38:22] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-750
+[2026-12-31 21:41:00] ep1 step 760/1260 opt=380 loss=4.0117 scale=8192 skip=0 vram=13.9G 389tok/s el=200.0min eta=2.19h
+[2026-12-31 21:46:14] ep1 step 780/1260 opt=390 loss=3.9553 scale=8192 skip=0 vram=13.9G 389tok/s el=205.2min eta=2.10h
+[2026-12-31 21:51:29] ep1 step 800/1260 opt=400 loss=3.9354 scale=8192 skip=0 vram=13.9G 389tok/s el=210.4min eta=2.02h
+[2026-12-31 21:56:43] ep1 step 820/1260 opt=410 loss=3.8362 scale=8192 skip=0 vram=13.9G 389tok/s el=215.7min eta=1.93h
+[2026-12-31 22:01:58] ep1 step 840/1260 opt=420 loss=3.9158 scale=8192 skip=0 vram=13.9G 389tok/s el=220.9min eta=1.84h
+[2026-12-31 22:07:12] ep1 step 860/1260 opt=430 loss=3.7648 scale=8192 skip=0 vram=13.9G 389tok/s el=226.2min eta=1.75h
+[2026-12-31 22:12:27] ep1 step 880/1260 opt=440 loss=3.8576 scale=8192 skip=0 vram=13.9G 389tok/s el=231.4min eta=1.67h
+[2026-12-31 22:17:41] ep1 step 900/1260 opt=450 loss=3.7531 scale=8192 skip=0 vram=13.9G 389tok/s el=236.6min eta=1.58h
+[2026-12-31 22:17:42] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-900
+[2026-12-31 22:22:56] ep1 step 920/1260 opt=460 loss=4.0073 scale=8192 skip=0 vram=13.9G 389tok/s el=241.9min eta=1.49h
+[2026-12-31 22:28:10] ep1 step 940/1260 opt=470 loss=3.8567 scale=8192 skip=0 vram=13.9G 389tok/s el=247.1min eta=1.40h
+[2026-12-31 22:33:24] ep1 step 960/1260 opt=480 loss=3.9658 scale=8192 skip=0 vram=13.9G 390tok/s el=252.4min eta=1.31h
+[2026-12-31 22:38:39] ep1 step 980/1260 opt=490 loss=3.7851 scale=8192 skip=0 vram=13.9G 390tok/s el=257.6min eta=1.23h
+[2026-12-31 22:43:54] ep1 step 1000/1260 opt=500 loss=4.0333 scale=8192 skip=0 vram=13.9G 390tok/s el=262.9min eta=1.14h
+[2026-12-31 22:49:09] ep1 step 1020/1260 opt=510 loss=3.7920 scale=8192 skip=0 vram=13.9G 390tok/s el=268.1min eta=1.05h
+[2026-12-31 22:54:24] ep1 step 1040/1260 opt=520 loss=3.9310 scale=8192 skip=0 vram=13.9G 390tok/s el=273.4min eta=0.96h
+[2026-12-31 22:57:02] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-1050
+[2026-12-31 22:59:39] ep1 step 1060/1260 opt=530 loss=3.9045 scale=8192 skip=0 vram=13.9G 390tok/s el=278.6min eta=0.88h
+[2026-12-31 23:04:54] ep1 step 1080/1260 opt=540 loss=3.7654 scale=8192 skip=0 vram=13.9G 390tok/s el=283.9min eta=0.79h
+[2026-12-31 23:10:09] ep1 step 1100/1260 opt=550 loss=3.9698 scale=8192 skip=0 vram=13.9G 390tok/s el=289.1min eta=0.70h
+[2026-12-31 23:15:24] ep1 step 1120/1260 opt=560 loss=3.9209 scale=8192 skip=0 vram=13.9G 390tok/s el=294.4min eta=0.61h
+[2026-12-31 23:20:39] ep1 step 1140/1260 opt=570 loss=3.9927 scale=8192 skip=0 vram=13.9G 390tok/s el=299.6min eta=0.53h
+[2026-12-31 23:25:54] ep1 step 1160/1260 opt=580 loss=3.8094 scale=8192 skip=0 vram=13.9G 390tok/s el=304.9min eta=0.44h
+[2026-12-31 23:31:08] ep1 step 1180/1260 opt=590 loss=3.9121 scale=8192 skip=0 vram=13.9G 390tok/s el=310.1min eta=0.35h
+[2026-12-31 23:36:23] ep1 step 1200/1260 opt=600 loss=3.9226 scale=8192 skip=0 vram=13.9G 390tok/s el=315.3min eta=0.26h
+[2026-12-31 23:36:24] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\ckpt-1200
+[2026-12-31 23:41:38] ep1 step 1220/1260 opt=610 loss=3.8199 scale=8192 skip=0 vram=13.9G 390tok/s el=320.6min eta=0.18h
+[2026-12-31 23:46:53] ep1 step 1240/1260 opt=620 loss=3.7935 scale=8192 skip=0 vram=13.9G 390tok/s el=325.8min eta=0.09h
+[2026-12-31 23:52:08] ep1 step 1260/1260 opt=630 loss=3.7400 scale=8192 skip=0 vram=13.9G 390tok/s el=331.1min eta=0.00h
+[2026-12-31 23:52:08] [D] 训练结束 reason=epochs 步数=1260 耗时 5.52h 吞吐 390tok/s
+[2026-12-31 23:52:09] [E] 适配器已保存 F:\mingyan\out_mingyan_v11\final
+[2026-12-31 23:52:09] 全流程 5.52h
