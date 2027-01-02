@@ -1,0 +1,12 @@
+{
+  "docs_used": 57094,
+  "bytes": 35678818,
+  "mb": 34.0,
+  "sources": {
+    "mingyan_train_v4mix.jsonl": 36984,
+    "mingyan_train_v8.jsonl": 19906,
+    "code": 68,
+    "docs": 0
+  },
+  "corpus": "F:\\mingyan\\foundation\\data\\corpus_raw.txt"
+}
