@@ -1,0 +1,20 @@
+{
+  "preset": "S1",
+  "params": 25172352,
+  "params_non_embedding": 12589440,
+  "steps": 60,
+  "interrupted": false,
+  "batch": 8,
+  "seq": 512,
+  "lr": 0.0006,
+  "tokens_corpus": 4998220,
+  "tokens_seen": 245760,
+  "seconds": 10.1,
+  "tok_per_s": 24298.4,
+  "init_loss": 10.157080745697021,
+  "final_loss": 8.45740475654602,
+  "loss_drop_pct": 16.73,
+  "device": "cuda",
+  "amp": true,
+  "final_ckpt": "F:\\mingyan\\foundation\\runs\\s1_probe\\final.pt"
+}
