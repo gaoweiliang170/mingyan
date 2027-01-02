@@ -1,0 +1,9 @@
+{
+  "n_tokens": 4998220,
+  "corpus": "F:\\mingyan\\foundation\\data\\corpus_raw.txt",
+  "corpus_mtime": 1798810589.1678152,
+  "tokenizer": "F:\\mingyan\\foundation\\tokenizer\\tokenizer.json",
+  "dtype": "uint16",
+  "bytes": 9996440,
+  "pack_seconds": 23.6
+}
