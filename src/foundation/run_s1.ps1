@@ -1,0 +1,10 @@
+$ErrorActionPreference = 'Continue'
+$env:PYTHONUTF8 = '1'
+$env:PYTHONIOENCODING = 'utf-8'
+$env:CUDA_VISIBLE_DEVICES = '0'
+$env:HF_HOME = 'F:\cache\hf'
+$env:TORCH_HOME = 'F:\cache\torch'
+Set-Location 'F:\mingyan\foundation'
+New-Item -ItemType Directory -Force -Path 'F:\mingyan\foundation\runs\s1' | Out-Null
+& 'F:\env\python311\python.exe' -m src.train.train_s1 --preset S1 --device cuda --steps 6000 --batch 32 --seq 512 --lr 1e-3 --warmup 200 --save-every 500 --log-every 50 --out 'F:\mingyan\foundation\runs\s1' *> 'F:\mingyan\foundation\runs\s1\run.log'
+"exit=$LASTEXITCODE" | Out-File -Append -Encoding utf8 'F:\mingyan\foundation\runs\s1\run.log'
