@@ -1,0 +1,51 @@
+{
+  "tokenizer": "F:\\mingyan\\foundation\\tokenizer\\tokenizer.json",
+  "vocab_size": 32768,
+  "compression": {
+    "zh_chars_per_token": 1.851,
+    "en_chars_per_token": 3.796,
+    "code_chars_per_token": 3.547,
+    "zh_samples": 20,
+    "en_samples": 20,
+    "code_samples": 5
+  },
+  "roundtrip": {
+    "total": 45,
+    "failed": 0,
+    "examples": []
+  },
+  "special_tokens": {
+    "<pad>": 1,
+    "<bos>": 1,
+    "<eos>": 1,
+    "<tool>": 1,
+    "</tool>": 1,
+    "<think>": 1,
+    "</think>": 1,
+    "<tool_result>": 1,
+    "</tool_result>": 1,
+    "<system>": 1,
+    "</system>": 1,
+    "<user>": 1,
+    "</user>": 1,
+    "<assistant>": 1,
+    "</assistant>": 1,
+    "<|endoftext|>": 1
+  },
+  "special_all_single": true,
+  "compare_qwen": {
+    "zh_tokens_mine": 255,
+    "zh_tokens_qwen": 302,
+    "en_tokens_mine": 328,
+    "en_tokens_qwen": 241,
+    "zh_ratio_qwen_over_mine": 1.184,
+    "en_ratio_qwen_over_mine": 0.735
+  },
+  "checks": {
+    "zh>=1.6": true,
+    "en>=3.5": true,
+    "roundtrip_100%": true,
+    "specials_single": true
+  },
+  "verdict": "PASS"
+}
