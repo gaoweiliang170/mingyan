@@ -1,0 +1,12 @@
+{
+  "v8": 6000,
+  "gsm8k": 3000,
+  "identity": 8000,
+  "tool_single": 1584,
+  "tool_loops": 16000,
+  "anti_halluc": 2400,
+  "total_rows": 36984,
+  "est_tokens": 4849690,
+  "no_system_rows": 4020,
+  "bytes": 24337321
+}
