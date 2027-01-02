@@ -1,0 +1,14 @@
+{
+  "identity": 18000,
+  "identity_stable": 960,
+  "tool_single": 960,
+  "tool_loops": 12000,
+  "tool_multi": 2500,
+  "anti_halluc": 3000,
+  "general": 7000,
+  "gsm8k": 3000,
+  "total_rows": 47420,
+  "est_tokens": 6601300,
+  "no_system_rows": 8283,
+  "bytes": 31169682
+}
